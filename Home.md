@@ -19,6 +19,10 @@ Welcome to the Advanced supervised PCA function SupervisedPCA Wiki
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#Lref"><b></a><br>References
 
 ## <a name="L1">Problem
+Let us consider set of points 
+<img src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form1.png"/>
+with several labels (classes). We want to find linear manifold in which distances between points of different classes are big and distances between points of the same class are small.
+
 ## <a name="L2">Property of Laplacian matrix
 ## <a name="L3">Advanced supervised PCA
 ## <a name="L4">Generalisation of Advanced supervised PCA
