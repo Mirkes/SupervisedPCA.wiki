@@ -20,7 +20,7 @@ Welcome to the Advanced supervised PCA function SupervisedPCA Wiki
 
 ## <a name="L1">Problem
 Let us consider set of points 
-<img width = "40%" src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form1.png"/>
+<img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form1.png"/>
 with several labels (classes). We want to find linear manifold in which distances between points of different classes are big and distances between points of the same class are small.
 
 ## <a name="L2">Property of Laplacian matrix
