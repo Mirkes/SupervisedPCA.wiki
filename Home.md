@@ -131,11 +131,22 @@ where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/Wi
 
 where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form34_LP.png"/> is defined by formula (16).
 
-
-
-
-
 ## <a name="L4">Generalisation of Advanced supervised PCA
+
+In previous section Advanced supervised PCA for problem with two classes is defined for problem with two classes. To generalize this method for k classes we need to define: <i>L<sub>i</sub></i> is index of points with label <i>i</i> (points of class <i>i</i>). Functions of interest are
+
+<img height=150 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form35_2425.png"/>
+
+where <i>D<sub>B</sub></i> is
+
+<img height=88 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form36_26.png"/>
+
+Laplacian matrices for problems (24) and (25) are defined as
+
+<img height=375 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form37_2728.png"/>
+
+
+
 ## <a name="L5">Criteria of cluster validity
 ### <a name="L51">Caliński and Harabasz index
 ### <a name="L52">The Davies - Bouldin index
