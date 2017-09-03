@@ -86,7 +86,7 @@ For function (10) Laplacian matrix has elements:
 
 In accordance with (4):
 
-<img height=330 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form20_14.png"/>
+<img height=315 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form20_14.png"/>
 
 For optimization function (11) we have formula 
 
