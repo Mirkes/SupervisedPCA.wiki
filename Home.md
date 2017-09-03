@@ -23,7 +23,7 @@ Let us consider set of points
 <img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form01_X.png"/>
 with several labels (classes). We want to find linear manifold in which distances between points of different classes are big and distances between points of the same class are small.
 
-We use approach of Laplacian matrix, described in [1]. 
+This problem is considered in [1] and [2]. In formulas derivation we follows approach of [3].
 
 ## <a name="L2">Property of Laplacian matrix
 Let us have Laplacian matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form02_Lambda.png"/>:
@@ -181,7 +181,7 @@ C_i=1/|L_i |  ∑_(j∈L_i)▒〖(y^j-μ_i )^' (y^j-μ_i ) 〗.	(31)
 ## <a name="L7">Method behaviour investigation
 ## <a name="Lref">References
 1.	Gorban, Alexander N., Zinovyev, Andrei Y. “Principal Graphs and Manifolds”, Chapter 2 in: Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods, and Techniques, Emilio Soria Olivas et al. (eds), IGI Global, Hershey, PA, USA, 2009, pp. 28-59.
-2.	Zinovyev, Andrei Y. "Visualisation of multidimensional data" Krasnoyarsk: KGTU p. 180 (2000) (In Russian).
+2.	Zinovyev, Andrei Y. "Visualisation of multidimensional data" Krasnoyarsk: KGTU, p. 180 (2000) (In Russian).
 1.	Koren, Yehuda, and Carmel, Liran. "Robust linear dimensionality reduction" IEEE transactions on visualization and computer graphics 10, no. 4 (2004): 459-470.
 2.	Xu, Rui, and Wunsch, Don. Clustering. Vol. 10. John Wiley & Sons, 2008.
 3.	Caliński, Tadeusz, and Jerzy Harabasz. "A dendrite method for cluster analysis." Communications in Statistics-theory and Methods 3.1 (1974): 1-27.
@@ -189,6 +189,7 @@ C_i=1/|L_i |  ∑_(j∈L_i)▒〖(y^j-μ_i )^' (y^j-μ_i ) 〗.	(31)
 5.	Dunn, Joseph C. "Well-separated clusters and optimal fuzzy partitions." Journal of cybernetics 4.1 (1974): 95-104.
 6.	Gath, Isak, and Amir B. Geva. "Unsupervised optimal fuzzy clustering." IEEE Transactions on pattern analysis and machine intelligence 11.7 (1989): 773-780.
 7.	Xie, Xuanli Lisa, and Gerardo Beni. "A validity measure for fuzzy clustering." IEEE Transactions on pattern analysis and machine intelligence 13.8 (1991): 841-847.
+10.	Fukuyama, Yoshiki. "A new method of choosing the number of clusters for the fuzzy c-mean method." Proc. 5th Fuzzy Syst. Symp., 1989. 1989.
 8.	Lichman, M. (2013). UCI Machine Learning Repository [http://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+%28Diagnostic%29]. Irvine, CA: University of California, School of Information and Computer Science.
 9.	Mirkes, E.M. Supervised PCA (2016). [https://github.com/Mirkes/SupervisedPCA]
 
