@@ -148,6 +148,26 @@ Laplacian matrices for problems (24) and (25) are defined as
 
 
 ## <a name="L5">Criteria of cluster validity
+There are several types of cluster validity measures [2]: external, internal and relative. External criteria compare result of clustering algorithm application with a priori knowledge of classes. Internal criteria evaluate quality of clustering structure by data only. Relative criteria compare results of application of two clustering algorithms.
+
+We do not apply any clustering algorithms but simple project data to different linear subspaces. It means that we can consider labels as clustering structure and we cannot apply external criteria. We can apply internal criteria to depict regularity and relative criteria to compare projections onto two different low dimensional linear subspaces.
+
+We will consider predefined classes as clusters in projection. Greater validity of classes means better projection.
+Let us define several useful values:
+
+Mean of class is
+μ_i=1/|L_i |  ∑_(j∈L_i)▒y^j .	(29)
+
+Sum of squared class error is
+e_i^2=∑_(j∈L_i)▒‖y^j-μ_i ‖^2 .	(30)
+
+Class covariance is
+C_i=1/|L_i |  ∑_(j∈L_i)▒〖(y^j-μ_i )^' (y^j-μ_i ) 〗.	(31)
+
+
+
+
+
 ### <a name="L51">Caliński and Harabasz index
 ### <a name="L52">The Davies - Bouldin index
 ### <a name="L53">The Dunn index family
@@ -160,6 +180,8 @@ Laplacian matrices for problems (24) and (25) are defined as
 ### <a name="L63">Breast cancer data set
 ## <a name="L7">Method behaviour investigation
 ## <a name="Lref">References
+1.	Gorban, Alexander N., Zinovyev, Andrei Y. “Principal Graphs and Manifolds”, Chapter 2 in: Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods, and Techniques, Emilio Soria Olivas et al. (eds), IGI Global, Hershey, PA, USA, 2009, pp. 28-59.
+2.	Zinovyev, Andrei Y. "Visualisation of multidimensional data" Krasnoyarsk: KGTU p. 180 (2000) (In Russian).
 1.	Koren, Yehuda, and Carmel, Liran. "Robust linear dimensionality reduction" IEEE transactions on visualization and computer graphics 10, no. 4 (2004): 459-470.
 2.	Xu, Rui, and Wunsch, Don. Clustering. Vol. 10. John Wiley & Sons, 2008.
 3.	Caliński, Tadeusz, and Jerzy Harabasz. "A dendrite method for cluster analysis." Communications in Statistics-theory and Methods 3.1 (1974): 1-27.
