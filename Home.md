@@ -20,10 +20,32 @@ Welcome to the Advanced supervised PCA function SupervisedPCA Wiki
 
 ## <a name="L1">Problem
 Let us consider set of points 
-<img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form1.png"/>
+<img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form01_X.png"/>
 with several labels (classes). We want to find linear manifold in which distances between points of different classes are big and distances between points of the same class are small.
 
+We use approach of Laplacian matrix, described in [1]. 
+
 ## <a name="L2">Property of Laplacian matrix
+Let us have Laplacian matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form02_Lambda.png"/>:
+
+<img height=60 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form03_1.png"/>
+
+Let us have data matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form01_X.png"/>. Each vector <i>x<sup>i</sup></i> is row of matrix _X_.
+
+For any <i>x=</i>(<i>x</i><sup>1</sup>,…,<i>x</i><sup><i>n</i></sup>) we can calculate
+
+<img height=330 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form04_2.png"/>
+
+After applying the property (1) we have
+
+<img height=450 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form05_3.png"/>
+
+Now we can calculate
+
+<img height=150 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form06_4.png"/>
+
+
+
 ## <a name="L3">Advanced supervised PCA
 ## <a name="L4">Generalisation of Advanced supervised PCA
 ## <a name="L5">Criteria of cluster validity
