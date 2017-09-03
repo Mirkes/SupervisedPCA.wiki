@@ -145,8 +145,6 @@ Laplacian matrices for problems (24) and (25) are defined as
 
 <img height=375 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form37_2728.png"/>
 
-
-
 ## <a name="L5">Criteria of cluster validity
 There are several types of cluster validity measures [2]: external, internal and relative. External criteria compare result of clustering algorithm application with a priori knowledge of classes. Internal criteria evaluate quality of clustering structure by data only. Relative criteria compare results of application of two clustering algorithms.
 
@@ -156,20 +154,27 @@ We will consider predefined classes as clusters in projection. Greater validity 
 Let us define several useful values:
 
 Mean of class is
-μ_i=1/|L_i |  ∑_(j∈L_i)▒y^j .	(29)
+
+<img height=75 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form38_29.png"/>
 
 Sum of squared class error is
-e_i^2=∑_(j∈L_i)▒‖y^j-μ_i ‖^2 .	(30)
+
+<img height=66 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form39_30.png"/>
 
 Class covariance is
-C_i=1/|L_i |  ∑_(j∈L_i)▒〖(y^j-μ_i )^' (y^j-μ_i ) 〗.	(31)
 
-
-
-
+<img height=73 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form40_31.png"/>
 
 ### <a name="L51">Caliński and Harabasz index
+Caliński and Harabasz index [5] (greater means better) is defined as:
+
+<img height=165 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form41_32.png"/>
+
 ### <a name="L52">The Davies - Bouldin index
+The Davies - Bouldin index [6] (less means better):
+
+<img height=170 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form42_33.png"/>
+
 ### <a name="L53">The Dunn index family
 ### <a name="L54">Fuzzy hypervolume
 ### <a name="L55">The Xie - Beni index
