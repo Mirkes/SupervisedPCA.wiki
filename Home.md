@@ -16,7 +16,7 @@ Welcome to the Advanced supervised PCA function SupervisedPCA Wiki
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L62"><b>&nbsp;&nbsp;&nbsp;&nbsp;Artificial set 2</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L63"><b>&nbsp;&nbsp;&nbsp;&nbsp;Breast cancer data set</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L7"><b>Method behaviour investigation</a><br>
-<a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#Lref"><b></a><br>References
+<a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#Lref"><b>References</a><br>
 
 ## <a name="L1">Problem
 Let us consider set of points 
@@ -61,4 +61,13 @@ Now we can calculate
 ### <a name="L63">Breast cancer data set
 ## <a name="L7">Method behaviour investigation
 ## <a name="Lref">References
+1.	Koren, Yehuda, and Carmel, Liran. "Robust linear dimensionality reduction" IEEE transactions on visualization and computer graphics 10, no. 4 (2004): 459-470.
+2.	Xu, Rui, and Wunsch, Don. Clustering. Vol. 10. John Wiley & Sons, 2008.
+3.	Caliński, Tadeusz, and Jerzy Harabasz. "A dendrite method for cluster analysis." Communications in Statistics-theory and Methods 3.1 (1974): 1-27.
+4.	Davies, David L., and Donald W. Bouldin. "A cluster separation measure." IEEE transactions on pattern analysis and machine intelligence 2 (1979): 224-227.
+5.	Dunn, Joseph C. "Well-separated clusters and optimal fuzzy partitions." Journal of cybernetics 4.1 (1974): 95-104.
+6.	Gath, Isak, and Amir B. Geva. "Unsupervised optimal fuzzy clustering." IEEE Transactions on pattern analysis and machine intelligence 11.7 (1989): 773-780.
+7.	Xie, Xuanli Lisa, and Gerardo Beni. "A validity measure for fuzzy clustering." IEEE Transactions on pattern analysis and machine intelligence 13.8 (1991): 841-847.
+8.	Lichman, M. (2013). UCI Machine Learning Repository [http://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+%28Diagnostic%29]. Irvine, CA: University of California, School of Information and Computer Science.
+9.	Mirkes, E.M. Supervised PCA (2016). [https://github.com/Mirkes/SupervisedPCA]
 
