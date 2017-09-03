@@ -44,9 +44,17 @@ Now we can calculate
 
 <img height=150 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form06_4.png"/>
 
-
-
 ## <a name="L3">Advanced supervised PCA
+
+Let us consider set of points <img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form01_X.png"/> with two labels (classes). Indices of points with label 1 belongs to set <i>L</i><sub>1</sub> and indices of point with label 2 belongs to set <i>L</i><sub>2</sub>. Let us denote the power of set <i>S</i> as |<i>S</i>|. We want to find the low dimensional linear manifold with maximal distances between projections of points of different sets and minimal distances between projection points of the same set.
+Let us consider centred data:
+
+<img height=76 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form07_5.png"/>
+
+Let us consider set of column vectors <img height=31 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form08_V.png"/> where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form09_delta.png"/> if <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form10_inej.png"/> and <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form11_delta.png"/> is Kronecker’s delta. Projection of data points onto <i>p</i> dimensional subspace is 
+
+
+
 ## <a name="L4">Generalisation of Advanced supervised PCA
 ## <a name="L5">Criteria of cluster validity
 ### <a name="L51">Caliński and Harabasz index
