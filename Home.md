@@ -82,6 +82,58 @@ To simplify algebra we introduce
 
 For function (10) Laplacian matrix has elements:
 
+<img height=240 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form19_13.png"/>
+
+In accordance with (4):
+
+<img height=315 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form20_14.png"/>
+
+For optimization function (11) we have formula 
+
+<img height=77 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form21_15.png"/>
+
+for Laplacian matrix with elements
+
+<img height=240 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form22_16.png"/>
+
+Further we consider problem (10) because for problem (11) results are the same.
+
+<b>Theorem II.1</b> from [1] states: Let <i>A</i> be an <img height=15 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form23_nxn.png"/> symmetric matrix. Denote by 
+<img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form24_eig.png"/> its sorted eigenvalues, and by <i>u</i><sup>1</sup>,...,<i>u<sup>n</sup></i> the corresponding eigenvectors. Then set of vectors <i>u</i><sup>1</sup>,...,<i>u<sup>p</sup></i> is the maximizer of the constrained maximization problem
+
+<img height=77 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form25_17.png"/>
+
+subject to: 
+
+<img height=36 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form26_18.png"/>
+
+In accordance with (14), (12) and (6) we can write
+
+<img height=170 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form27_19.png"/>
+
+<img height=190 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form28_20.png"/>
+
+Matrices (13) and (16) are symmetrical. It means that matrix
+
+<img height=18 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form29_21.png"/>
+
+is symmetrical too because property (1):
+
+<img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form30_sym.png"/>
+
+In accordance with Theorem II.1 from [1] we can conclude that solution of problems (10) and (11) are the set of the <i>p</> eigenvectors of matrix <i>A</i> with greatest values of eigenvalues. For problem (10) matrix <i>A</i> is
+
+<img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form31_22.png"/>
+
+where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form32_LC.png"/> is defined by formula (13) and for problem (11) matrix <i>A</i> is
+
+<img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form33_23.png"/>
+
+where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form34_LP.png"/> is defined by formula (16).
+
+
+
+
 
 ## <a name="L4">Generalisation of Advanced supervised PCA
 ## <a name="L5">Criteria of cluster validity
