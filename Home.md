@@ -176,6 +176,18 @@ The Davies - Bouldin index [6] (less means better):
 <img height=170 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form42_33.png"/>
 
 ### <a name="L53">The Dunn index family
+In this study the Dunn index family [7] includes 12 criteria (greater means better):
+
+<img height=75 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form43_34.png"/>
+
+where <i>D</i>(<i>L<sub>i</sub>, L<sub>j</sub></i> ) is distance between two classes and can be calculated by one of the following formulas
+
+<img height=210 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form44_dist.png"/>
+
+and <i>diam</i>(<i>L<sub>i</sub></>) is diameter of class and can be calculated as
+
+<img height=182 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form45_diam.png"/>
+
 ### <a name="L54">Fuzzy hypervolume
 ### <a name="L55">The Xie - Beni index
 ### <a name="L56">The Fukuyama - Sugeno index
