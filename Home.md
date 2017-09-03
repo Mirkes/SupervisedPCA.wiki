@@ -53,6 +53,34 @@ Let us consider centred data:
 
 Let us consider set of column vectors <img height=31 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form08_V.png"/> where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form09_delta.png"/> if <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form10_inej.png"/> and <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form11_delta.png"/> is Kronecker’s delta. Projection of data points onto <i>p</i> dimensional subspace is 
 
+<img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form12_6.png"/>
+
+Squared distance between projections of two points <i>x<sup>i</sup></i> and <i>x<sup>j</sup></i> is
+
+<img height=41 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form13_7.png"/>
+
+Average squared distance between projections of points of different sets is
+
+<img height=73 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form14_8.png"/>
+
+Average of squared distances inside one set is
+
+<img height=73 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form15_9.png"/>
+
+Function of interest can be written as
+
+<img height=50 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form16_10.png"/>
+
+Alternative way is
+
+<img height=67 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form17_11.png"/>
+
+Function (10) takes into account equal contribution of internal distances for two classes and function (11) takes into account equal contribution of all pairs of points of the same class.
+To simplify algebra we introduce 
+
+<img height=31 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form18_12.png"/>
+
+For function (10) Laplacian matrix has elements:
 
 
 ## <a name="L4">Generalisation of Advanced supervised PCA
