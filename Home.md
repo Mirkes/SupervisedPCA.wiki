@@ -252,6 +252,7 @@ Figure 6 shows graphs of different measures of cluster validity for one dimensio
 
 Figure 6. Cluster validity criteria for different α for one dimensional projection of artificial data set: a Caliński-Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume, e Fukuyama - Sugeno index and f-q Dunn index with different measures of distance between clusters and diameter of cluster.
 
+Table 1. Optimal α for different cluster validity criteria for one dimensional projections
 
 <table><tr><td>Cluster validity criterion</td><td>Fig</td><td>α</td><td></td><td>Cluster validity criterion</td><td>Fig</td><td>α</tr>
 <tr><td>Dunn index 8</td><td>m</td><td>0.13</td><td></td><td>Davies-Bouldin index</td><td>b</td><td>3.33</tr>
@@ -264,7 +265,59 @@ Figure 6. Cluster validity criteria for different α for one dimensional project
 <tr><td>Xie-Beni index</td><td>c</td><td>2.67</td><td></td><td>Dunn index 9</td><td>n</td><td>50</tr>
 <tr><td>Dunn index 12</td><td>q</td><td>2.93</td></tr></table>
 
+<img height=615 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form55_f7.png"/>
 
+Figure 7. Changing of projections onto the first principal component (horizontal axis) for different values of α: a 0.13, b 0.52, c 1, d 1.32, e 1.65, f 2.67, g 2.93, h 3.33 and i 50.
+
+Figure 8 shows graphs of different measures of cluster validity for two dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity. Values of optimal α for each measure are presented in Table 2. Corresponding two dimensional projections are presented in Figure 9.
+
+<img height=450 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form56_f8.png"/>
+
+Figure 8. Cluster validity criteria for different α for two dimensional projection of artificial data set: a Caliński-Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f-q Dunn index with different measures of distance between clusters and diameter of cluster.
+
+Table 2. Optimal α for different cluster validity criteria
+
+<table><tr><td>Cluster validity criterion</td><td>Fig</td><td>α</td><td></td><td>Cluster validity criterion</td><td>Fig</td><td>α</tr>
+<tr><td>Dunn index 5</td><td>j</td><td>-1</td><td></td><td>Xie-Beni index</td><td>c</td><td>1.52</tr>
+<tr><td>Dunn index 7</td><td>l</td><td>-1</td><td></td><td>Dunn index 4</td><td>i</td><td>1.68</tr>
+<tr><td>Dunn index 8</td><td>m</td><td>-1</td><td></td><td>Dunn index 6</td><td>k</td><td>22.56</tr>
+<tr><td>Dunn index 12</td><td>q</td><td>-1</td><td></td><td>Caliński-Harabasz index</td><td>a</td><td>50</tr>
+<tr><td>Dunn index 2</td><td>g</td><td>-0.82</td><td></td><td>Fukuyama-Sugeno index</td><td>e</td><td>50</tr>
+<tr><td>Dunn index 11</td><td>p</td><td>-0.82</td><td></td><td>Dunn index 1</td><td>f</td><td>50</tr>
+<tr><td>Fuzzy hypervolume</td><td>d</td><td>1</td><td></td><td>Dunn index 3</td><td>h</td><td>50</tr>
+<tr><td>Dunn index 10</td><td>o</td><td>1.48</td><td></td><td>Dunn index 9</td><td>n</td><td>50</tr>
+<tr><td>Davies-Bouldin index</td><td>b</td><td>1.52</tr></table>
+
+<img height=630 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form57_f9.png"/>
+
+Figure 9. Changing of projections onto the first two principal component (horizontal axis corresponds to the first component and vertical axis corresponds to the second component) for different values of α: a -1, b -0.82, c 1, d 1.48, e 1.52, f 1.68, g 22.56 and h 50.
+
+The best result of manual search of separated clusters is presented in Figure 10 and comparison of cluster validity criteria is presented in Table 3. We can see that manual finding contains three isolated clusters but this structure is worse than projections which are presented in Figure 9 at least for one criterion. Unfortunately we cannot use manual search for high dimensional data.
+
+<img height=180 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form58_f10.png"/>
+
+Figure 10. The best result of manual search of separated clusters in 2D projections
+
+Table 3. Comparison of cluster validity criteria for automatic and manual search
+
+<table><tr><td>Criterion</td><td>Fig</td><td>Automatic</td><td>Manual</tr>
+<tr><td>Caliński-Harabasz index</td><td>a</td><td>3972.823</td><td>50.779</tr>
+<tr><td>Davies-Bouldin index</td><td>b</td><td>3.694</td><td>7.761</tr>
+<tr><td>Xie-Beni index</td><td>c</td><td>0.007</td><td>0.030</tr>
+<tr><td>Fuzzy hypervolume</td><td>d</td><td>-204.869</td><td>-63.241</tr>
+<tr><td>Fukuyama-Sugeno index</td><td>e</td><td>8381.604</td><td>61751.216</tr>
+<tr><td>Dunn index 1</td><td>f</td><td>0.297</td><td>0.089</tr>
+<tr><td>Dunn index 2</td><td>g</td><td>0.415</td><td>0.208</tr>
+<tr><td>Dunn index 3</td><td>h</td><td>10.780</td><td>1.326</tr>
+<tr><td>Dunn index 4</td><td>i</td><td>1.080</td><td>0.307</tr>
+<tr><td>Dunn index 5</td><td>j</td><td>2.038</td><td>0.714</tr>
+<tr><td>Dunn index 6</td><td>k</td><td>21.075</td><td>4.553</tr>
+<tr><td>Dunn index 7</td><td>l</td><td>0.509</td><td>0.254</tr>
+<tr><td>Dunn index 8</td><td>m</td><td>1.039</td><td>0.589</tr>
+<tr><td>Dunn index 9</td><td>n</td><td>15.953</td><td>3.758</tr>
+<tr><td>Dunn index 10</td><td>o</td><td>0.281</td><td>0.108</tr>
+<tr><td>Dunn index 11</td><td>p</td><td>0.568</td><td>0.250</tr>
+<tr><td>Dunn index 12</td><td>q</td><td>3.684</td><td>1.598</tr></table>
 
 ### <a name="L63">Breast cancer data set
 ## <a name="L7">Method behaviour investigation
