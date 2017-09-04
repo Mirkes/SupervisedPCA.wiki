@@ -292,7 +292,7 @@ Table 2. Optimal α for different cluster validity criteria
 
 Figure 9. Changing of projections onto the first two principal component (horizontal axis corresponds to the first component and vertical axis corresponds to the second component) for different values of α: a -1, b -0.82, c 1, d 1.48, e 1.52, f 1.68, g 22.56 and h 50.
 
-The best result of manual search of separated clusters is presented in Figure 10 and comparison of cluster validity criteria is presented in Table 3. We can see that manual finding contains three isolated clusters but this structure is worse than projections which are presented in Figure 9 at least for one criterion. Unfortunately we cannot use manual search for high dimensional data.
+The best result of manual search of separated clusters is presented in Figure 10 and comparison of cluster validity criteria is presented in Table 3. We can see that manual finding contains three isolated clusters but this structure is worse than projections which are presented in Figure 9 for all criteria. Unfortunately we cannot use manual search for high dimensional data.
 
 <img height=180 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form58_f10.png"/>
 
@@ -320,7 +320,53 @@ Table 3. Comparison of cluster validity criteria for automatic and manual search
 <tr><td>Dunn index 12</td><td>q</td><td>3.684</td><td>1.598</tr></table>
 
 ### <a name="L63">Breast cancer data set
+Visualisation of Breast cancer dataset is presented in Figure 11 and Figure 12.
+
+<img height=180 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form59_f11.png"/>
+
+Figure 11. Projections of Breast cancer data onto space of the two first advanced principal components for different value of α: a) -1, b) 0 (supervised PCA) c) 1 and d) 5
+
+<img height=180 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form60_f12.png"/>
+
+Figure 12. Breast cancer database: a in space of the two first features, b in the space of the two first usual PC, and c in the space of the two first supervised PCs
+
 ## <a name="L7">Method behaviour investigation
+Table 4 contains eigenvalues of matrix (22) for two value of α for three data set. We can see that for artificial data sets for α=0.99 most of eigenvalues really equal to zero because value 10-16 belongs to interval of rounding error. Artificial 1 dataset is approximately one dimensional and Artificial 2 dataset is approximately two dimensional. We observe the same number of positive eigenvalues for these datasets when α=1. For α=5/3 all eigenvalues exclude one are negative. Value of α for which all eigenvalues become negative is different for different datasets: 7 for Breast cancer, 171 for Artificial 1 and 109 for Artificial 2.
+
+Table 4. Eigenvalues of matrix (22) for two value of α for three data set
+<table><tr><td>Data set</td><td colspan="2">Breast cancer</td><td colspan="2">Artificial 1</td><td colspan="3">Artificial 2</td></tr>
+<tr><td>α</td><td>0.99</td><td>1</td><td>0.99</td><td>1</td><td>0.99</td><td>1</td><td>5/3</td></tr>
+<tr><td>1</td><td>0.999889</td><td>1.000094</td><td>1</td><td>1.029187</td><td>0.79322</td><td>0.798897</td><td>5.161371</td></tr>
+<tr><td>2</td><td>9.97×10<sup>-5</sup></td><td>-8.44×10<sup>-5</sup></td><td>2.01×10<sup>-18</sup></td><td>-0.028638</td><td>0.20678</td><td>0.205582</td><td>-3.726389</td></tr>
+<tr><td>3</sup></td><td>9.75×10<sup>-6</sup></td><td>-8.27×10<sup>-6</sup></td><td>2.01×10<sup>-18</sup></td><td>-4.14×10<sup>-5</sup></td><td>5.65×10<sup>-18</sup></td><td>-2.60×10<sup>-5</sup></td><td>-0.313090</td></tr>
+<tr><td>4</td><td>8.87×10<sup>-7</sup></td><td>-7.26×10<sup>-7</sup></td><td>5.15×10<sup>-19</sup></td><td>-9.29×10<sup>-5</sup></td><td>5.65×10<sup>-18</sup></td><td>-2.76×10<sup>-5</sup></td><td>-0.000165</sup></td></tr>
+<tr><td>5</td><td>4.95×10<sup>-7</sup></td><td>-3.01×10<sup>-7</sup></td><td>-5.61×10<sup>-19</sup></td><td>-8.50×10<sup>-5</sup></td><td>1.64×10<sup>-18</sup></td><td>-2.89×10<sup>-5</sup></td><td>-0.024547</td></tr>
+<tr><td>6</td><td>3.87×10<sup>-8</sup></td><td>-2.77×10<sup>-8</sup></td><td>-2.71×10<sup>-18</sup></td><td>-7.95×10<sup>-5</sup></td><td>-5.47×10<sup>-18</sup></td><td>-3.21×10<sup>-5</sup></td><td>-0.023068</td></tr>
+<tr><td>7</td><td>2.29×10<sup>-8</sup></td><td>-1.52×10<sup>-8</sup></td><td>-2.71×10<sup>-18</sup></td><td>-5.33×10<sup>-5</sup></td><td>-8.10×10<sup>-18</sup></td><td>-3.58×10<sup>-5</sup></td><td>-0.021013</td></tr>
+<tr><td>8</td><td>4.72×10<sup>-9</sup></td><td>-3.24×10<sup>-9</sup></td><td>-1.63×10<sup>-17</sup></td><td>-6.97×10<sup>-5</sup></td><td>-9.28×10<sup>-18</sup></td><td>-3.78×10<sup>-5</sup></td><td>-0.016608</td></tr>
+<tr><td>9</td><td>2.07×10<sup>-9</sup></td><td>-1.61×10<sup>-9</sup></td><td>-1.43×10<sup>-16</sup></td><td>-6.49×10<sup>-5</sup></td><td>-9.28×10<sup>-18</sup></td><td>-4.20×10<sup>-5</sup></td><td>-0.017492</td></tr>
+<tr><td>10</td><td>1.03×10<sup>-9</sup></td><td>-6.09×10<sup>-10</sup></td><td>-2.26×10<sup>-16</sup></td><td>-6.20×10<sup>-5</sup></td><td>-8.76×10<sup>-16</sup></td><td>-0.00425</sup></td><td>-0.018999</td></tr>
+<tr><td>11</sup></td><td>4.32×10<sup>-10</sup></td><td>-2.84×10<sup>-10</sup></td></tr>
+<tr><td>12</td><td>9.52×10<sup>-11</sup></td><td>-6.56×10<sup>-11</sup></td></tr>
+<tr><td>13</td><td>4.12×10<sup>-11</sup></td><td>-3.03×10<sup>-11</sup></td></tr>
+<tr><td>14</td><td>2.76×10<sup>-11</sup></td><td>-1.89×10<sup>-11</sup></td></tr>
+<tr><td>15</td><td>1.72×10<sup>-11</sup></td><td>-1.26×10<sup>-11</sup></td></tr>
+<tr><td>16</td><td>8.15×10<sup>-12</sup></td><td>-5.40×10<sup>-12</sup></td></tr>
+<tr><td>17</td><td>4.64×10<sup>-12</sup></td><td>-2.68×10<sup>-12</sup></td></tr>
+<tr><td>18</td><td>2.91×10<sup>-12</sup></td><td>-1.86×10<sup>-12</sup></td></tr>
+<tr><td>19</td><td>2.26×10<sup>-12</sup></td><td>-1.30×10<sup>-12</sup></td></tr>
+<tr><td>20</td><td>2.08×10<sup>-12</sup></td><td>-1.34×10<sup>-12</sup></td></tr>
+<tr><td>21</td><td>9.82×10<sup>-13</sup></td><td>-6.25×10<sup>-13</sup></td></tr>
+<tr><td>22</td><td>7.21×10<sup>-13</sup></td><td>-4.57×10<sup>-13</sup></td></tr>
+<tr><td>23</td><td>4.31×10<sup>-13</sup></td><td>-2.72×10<sup>-13</sup></td></tr>
+<tr><td>24</td><td>3.54×10<sup>-13</sup></td><td>-2.08×10<sup>-13</sup></td></tr>
+<tr><td>25</td><td>2.02×10<sup>-13</sup></td><td>-1.29×10<sup>-13</sup></td></tr>
+<tr><td>26</td><td>1.58×10<sup>-13</sup></td><td>-1.05×10<sup>-13</sup></td></tr>
+<tr><td>27</td><td>4.70×10<sup>-14</sup></td><td>-3.18×10<sup>-14</sup></td></tr>
+<tr><td>28</td><td>3.52×10<sup>-14</sup></td><td>-4.34×10<sup>-15</sup></td></tr>
+<tr><td>29</td><td>2.51×10<sup>-14</sup></td><td>-2.15×10<sup>-14</sup></td></tr>
+<tr><td>30</td><td>8.40×10<sup>-15</sup></td><td>-1.60×10<sup>-14</sup></td></tr></table>
+
 ## <a name="Lref">References
 1.	Gorban, Alexander N., Zinovyev, Andrei Y. “Principal Graphs and Manifolds”, Chapter 2 in: Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods, and Techniques, Emilio Soria Olivas et al. (eds), IGI Global, Hershey, PA, USA, 2009, pp. 28-59.
 2.	Zinovyev, Andrei Y. "Visualisation of multidimensional data" Krasnoyarsk: KGTU, p. 180 (2000) (In Russian).
