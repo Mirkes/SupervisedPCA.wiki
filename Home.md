@@ -201,7 +201,7 @@ The Xie - Beni index [9] (less means better):
 <img height=87 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form47_36.png"/>
 
 ### <a name="L56">The Fukuyama - Sugeno index
-The Fukuyama - Sugeno index [10],
+The Fukuyama - Sugeno index [10] (less means better),
 
 <img height=77 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form48_37.png"/>
 
