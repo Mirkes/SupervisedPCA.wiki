@@ -253,14 +253,16 @@ Figure 6 shows graphs of different measures of cluster validity for one dimensio
 Figure 6. Cluster validity criteria for different α for one dimensional projection of artificial data set: a Caliński-Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume, e Fukuyama - Sugeno index and f-q Dunn index with different measures of distance between clusters and diameter of cluster.
 
 
-
-<table border=1><tr><td>Network</td><td>0.25</td><td>0.5</td><td>0.75</td></tr>
-<tr><td>Usual without self connection</td><td>0</td><td>6</td><td>4</td></tr>
-<tr><td>Usual complete</td><td>0</td><td>2</td><td>3</td></tr>
-<tr><td>Orthogonal</td><td>0</td><td>6</td><td>10</td></tr></table>
-
-
-
+<table><tr><td>Cluster validity criterion</td><td>Fig</td><td>α</td><td></td><td>Cluster validity criterion</td><td>Fig</td><td>α</tr>
+<tr><td>Dunn index 8</td><td>m</td><td>0.13</td><td></td><td>Davies-Bouldin index</td><td>b</td><td>3.33</tr>
+<tr><td>Dunn index 5</td><td>j</td><td>0.52</td><td></td><td>Caliński-Harabasz index</td><td>a</td><td>50</tr>
+<tr><td>Fuzzy hypervolume</td><td>d</td><td>1</td><td></td><td>Fukuyama-Sugeno index</td><td>e</td><td>50</tr>
+<tr><td>Dunn index 11</td><td>p</td><td>1.32</td><td></td><td>Dunn index 1</td><td>f</td><td>50</tr>
+<tr><td>Dunn index 4</td><td>i</td><td>1.65</td><td></td><td>Dunn index 2</td><td>g</td><td>50</tr>
+<tr><td>Dunn index 7</td><td>l</td><td>1.65</td><td></td><td>Dunn index 3</td><td>h</td><td>50</tr>
+<tr><td>Dunn index 10</td><td>o</td><td>1.65</td><td></td><td>Dunn index 6</td><td>k</td><td>50</tr>
+<tr><td>Xie-Beni index</td><td>c</td><td>2.67</td><td></td><td>Dunn index 9</td><td>n</td><td>50</tr>
+<tr><td>Dunn index 12</td><td>q</td><td>2.93</td></tr></table>
 
 
 
