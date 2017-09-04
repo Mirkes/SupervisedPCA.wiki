@@ -227,10 +227,43 @@ Figure 1. Changing of projections onto the first principal component (horizontal
 
 <img height=200 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form50_f2.png"/>
 
+Figure 2. Cluster validity criteria for different α for one dimensional projection of artificial data set: a Caliński and Harabasz index, b Davies - Bouldin index (blue), Xie - Beni index (red) and Fuzzy hypervolume (yellow), c Fukuyama - Sugeno index and d, e and f Dunn index with different measures of distance between clusters and diameter of cluster.
 
+<img height=270 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form51_f3.png"/>
 
+Figure 3. Cluster validity criteria for different α for two dimensional projection of artificial data set: a Caliński and Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f, g and h Dunn index with different measures of distance between clusters and diameter of cluster.
+
+Figure 3 shows graphs of different measures of cluster validity for two dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.98≤α≤1. Figure 4 shows graphs of different measures of cluster validity for tree dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.98≤α≤1.
+
+<img height=270 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form52_f4.png"/>
+
+Figure 4. Cluster validity criteria for different α for three dimensional projection of artificial data set: a Caliński and Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f, g and h Dunn index with different measures of distance between clusters and diameter of cluster.
+
+Figure 5 shows changing of cluster validity criteria for artificial dataset for different dimension of projection. We can see that the best result corresponds to one dimensional projection. It is true for the first artificial data set.
+
+<img height=270 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form53_f5.png"/>
+
+Figure 5. Graph of validity criteria for different dimensions for α=10.
 
 ### <a name="L62">Artificial set 2
+Figure 6 shows graphs of different measures of cluster validity for one dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity. Values of optimal α for each measure are presented in Table 1. Corresponding one dimensional projections are presented in Figure 7.
+
+<img height=440 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form54_f6.png"/>
+
+Figure 6. Cluster validity criteria for different α for one dimensional projection of artificial data set: a Caliński-Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume, e Fukuyama - Sugeno index and f-q Dunn index with different measures of distance between clusters and diameter of cluster.
+
+
+
+<table border=1><tr><td>Network</td><td>0.25</td><td>0.5</td><td>0.75</td></tr>
+<tr><td>Usual without self connection</td><td>0</td><td>6</td><td>4</td></tr>
+<tr><td>Usual complete</td><td>0</td><td>2</td><td>3</td></tr>
+<tr><td>Orthogonal</td><td>0</td><td>6</td><td>10</td></tr></table>
+
+
+
+
+
+
 ### <a name="L63">Breast cancer data set
 ## <a name="L7">Method behaviour investigation
 ## <a name="Lref">References
