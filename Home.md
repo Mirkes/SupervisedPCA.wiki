@@ -474,7 +474,7 @@ and α is parameter which define relative cost of closeness of points of the sam
 
 It was shown that this problem is equivalent to
 
-<img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form80_f1.png"/>
+(38)&nbsp;&nbsp;&nbsp;&nbsp;<img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form80_f1.png"/>
 
 where <i>y<sub>i</sub></i> is projection of matrix <i>X</i> onto vector <i>v<sup>i</sup></i>:
 
