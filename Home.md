@@ -6,7 +6,7 @@ Welcome to the Advanced supervised PCA function SupervisedPCA Wiki
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L3"><b>Advanced supervised PCA</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L4"><b>Generalisation of Advanced supervised PCA</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L5"><b>Criteria of cluster validity</a><br>
-<a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L51"><b>&nbsp;&nbsp;&nbsp;&nbsp;CaliÅ„ski and Harabasz index</a><br>
+<a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L51"><b>&nbsp;&nbsp;&nbsp;&nbsp;Cali&nacute;ski and Harabasz index</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L52"><b>&nbsp;&nbsp;&nbsp;&nbsp;The Davies - Bouldin index</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L53"><b>&nbsp;&nbsp;&nbsp;&nbsp;The Dunn index family</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L54"><b>&nbsp;&nbsp;&nbsp;&nbsp;Fuzzy hypervolume</a><br>
@@ -255,7 +255,7 @@ Class covariance is
 
 <img height=73 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form40_31.png"/>
 
-### <a name="L51">CaliÅ„ski and Harabasz index
+### <a name="L51">Cali&nacute;ski and Harabasz index
 CaliÅ„ski and Harabasz index [5] (greater means better) is defined as:
 
 <img height=165 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form41_32.png"/>
@@ -504,7 +504,7 @@ The last formula demonstrates principal distinctions of ASPCA and PCA:
 2.	Zinovyev, Andrei Y. "Visualisation of multidimensional data" Krasnoyarsk: KGTU, p. 180 (2000) (In Russian).
 1.	Koren, Yehuda, and Carmel, Liran. "Robust linear dimensionality reduction" IEEE transactions on visualization and computer graphics 10, no. 4 (2004): 459-470.
 2.	Xu, Rui, and Wunsch, Don. Clustering. Vol. 10. John Wiley & Sons, 2008.
-3.	CaliÅ„ski, Tadeusz, and Jerzy Harabasz. "A dendrite method for cluster analysis." Communications in Statistics-theory and Methods 3.1 (1974): 1-27.
+3.	Cali&nacute;ski, Tadeusz, and Jerzy Harabasz. "A dendrite method for cluster analysis." Communications in Statistics-theory and Methods 3.1 (1974): 1-27.
 4.	Davies, David L., and Donald W. Bouldin. "A cluster separation measure." IEEE transactions on pattern analysis and machine intelligence 2 (1979): 224-227.
 5.	Dunn, Joseph C. "Well-separated clusters and optimal fuzzy partitions." Journal of cybernetics 4.1 (1974): 95-104.
 6.	Gath, Isak, and Amir B. Geva. "Unsupervised optimal fuzzy clustering." IEEE Transactions on pattern analysis and machine intelligence 11.7 (1989): 773-780.
