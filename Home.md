@@ -474,8 +474,12 @@ and α is parameter which define relative cost of closeness of points of the sam
 
 It was shown that this problem is equivalent to
 
-(38)&nbsp;&nbsp;&nbsp;&nbsp;<img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form80_f1.png"/>
-
+(38)&nbsp;&nbsp;&nbsp;&nbsp;
+<sub><sub>
+<sub><sub>
+<img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form80_f1.png"/>
+</sub></sub>
+</sub></sub>
 where <i>y<sub>i</sub></i> is projection of matrix <i>X</i> onto vector <i>v<sup>i</sup></i>:
 
 <img height=31 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form18_12.png"/>
@@ -484,7 +488,7 @@ In [3] is proven that solution <i>V</i> of problem is the set of the first <i>p<
 
 <img height=18 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form29_21.png"/>
 
-It means that we can consider summands in right hand side of (50) separately. Let us denote ordered eigenvalues of matrix A as σ_1≥⋯≥σ_m. Numbering of eigenvalues is corresponds to numbering of eigenvectors. Let us consider one summand of (50)
+It means that we can consider summands in right hand side of (38) separately. Let us denote ordered eigenvalues of matrix A as σ_1≥⋯≥σ_m. Numbering of eigenvalues is corresponds to numbering of eigenvectors. Let us consider one summand of (50)
 y_r^' Λy_r=(Xv^r )^' ΛXv^r=〖v^r〗^' X^' ΛXv^r=〖v^r〗^' Av^r=〖v^r〗^' σ_r v^r=σ_r.	(52)
 
 It means that we can rewrite (50) as
