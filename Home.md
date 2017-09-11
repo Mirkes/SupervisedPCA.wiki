@@ -20,130 +20,130 @@ Welcome to the Advanced supervised PCA function SupervisedPCA Wiki
 
 ## <a name="L1">Problem
 Let us consider set of points 
-<img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form01_X.png"/>
+<img height=25 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form01_X.png"/>
 with several labels (classes). We want to find linear manifold in which distances between points of different classes are big and distances between points of the same class are small.
 
 This problem is considered in [1] and [2]. In formulas derivation we follows approach of [3].
 
 ## <a name="L2">Property of Laplacian matrix
-Let us have Laplacian matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form02_Lambda.png"/>:
+Let us have Laplacian matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form02_Lambda.png"/>:
 
 <img height=60 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form03_1.png"/>
 
-Let us have data matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form01_X.png"/>. Each vector <i>x<sup>i</sup></i> is row of matrix _X_.
+Let us have data matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form01_X.png"/>. Each vector <i>x<sup>i</sup></i> is row of matrix _X_.
 
 For any <i>x=</i>(<i>x</i><sup>1</sup>,…,<i>x</i><sup><i>n</i></sup>) we can calculate
 
-<img height=330 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form04_2.png"/>
+<img height=330 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form04_2.png"/>
 
 After applying the property (1) we have
 
-<img height=450 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form05_3.png"/>
+<img height=450 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form05_3.png"/>
 
 Now we can calculate
 
-<img height=150 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form06_4.png"/>
+<img height=150 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form06_4.png"/>
 
 ## <a name="L3">Advanced supervised PCA
 
-Let us consider set of points <img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form01_X.png"/> with two labels (classes). Indices of points with label 1 belongs to set <i>L</i><sub>1</sub> and indices of point with label 2 belongs to set <i>L</i><sub>2</sub>. Let us denote the power of set <i>S</i> as |<i>S</i>|. We want to find the low dimensional linear manifold with maximal distances between projections of points of different sets and minimal distances between projection points of the same set.
+Let us consider set of points <img height=25 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form01_X.png"/> with two labels (classes). Indices of points with label 1 belongs to set <i>L</i><sub>1</sub> and indices of point with label 2 belongs to set <i>L</i><sub>2</sub>. Let us denote the power of set <i>S</i> as |<i>S</i>|. We want to find the low dimensional linear manifold with maximal distances between projections of points of different sets and minimal distances between projection points of the same set.
 Let us consider centred data:
 
-<img height=76 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form07_5.png"/>
+<img height=76 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form07_5.png"/>
 
-Let us consider set of column vectors <img height=31 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form08_V.png"/> where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form09_delta.png"/> if <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form10_inej.png"/> and <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form11_delta.png"/> is Kronecker’s delta. Projection of data points onto <i>p</i> dimensional subspace is 
+Let us consider set of column vectors <img height=31 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form08_V.png"/> where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form09_delta.png"/> if <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form10_inej.png"/> and <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form11_delta.png"/> is Kronecker’s delta. Projection of data points onto <i>p</i> dimensional subspace is 
 
-<img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form12_6.png"/>
+<img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form12_6.png"/>
 
 Squared distance between projections of two points <i>x<sup>i</sup></i> and <i>x<sup>j</sup></i> is
 
-<img height=41 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form13_7.png"/>
+<img height=41 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form13_7.png"/>
 
 Average squared distance between projections of points of different sets is
 
-<img height=73 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form14_8.png"/>
+<img height=73 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form14_8.png"/>
 
 Average of squared distances inside one set is
 
-<img height=73 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form15_9.png"/>
+<img height=73 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form15_9.png"/>
 
 Function of interest can be written as
 
-<img height=50 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form16_10.png"/>
+<img height=50 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form16_10.png"/>
 
 Alternative way is
 
-<img height=67 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form17_11.png"/>
+<img height=67 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form17_11.png"/>
 
 Function (10) takes into account equal contribution of internal distances for two classes and function (11) takes into account equal contribution of all pairs of points of the same class.
 To simplify algebra we introduce 
 
-<img height=31 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form18_12.png"/>
+<img height=31 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form18_12.png"/>
 
 For function (10) Laplacian matrix has elements:
 
-<img height=240 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form19_13.png"/>
+<img height=240 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form19_13.png"/>
 
 In accordance with (4):
 
-<img height=315 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form20_14.png"/>
+<img height=315 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form20_14.png"/>
 
 For optimization function (11) we have formula 
 
-<img height=77 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form21_15.png"/>
+<img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form21_15.png"/>
 
 for Laplacian matrix with elements
 
-<img height=240 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form22_16.png"/>
+<img height=240 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form22_16.png"/>
 
 Further we consider problem (10) because for problem (11) results are the same.
 
-<b>Theorem II.1</b> from [1] states: Let <i>A</i> be an <img height=15 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form23_nxn.png"/> symmetric matrix. Denote by 
-<img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form24_eig.png"/> its sorted eigenvalues, and by <i>u</i><sup>1</sup>,...,<i>u<sup>n</sup></i> the corresponding eigenvectors. Then set of vectors <i>u</i><sup>1</sup>,...,<i>u<sup>p</sup></i> is the maximizer of the constrained maximization problem
+<b>Theorem II.1</b> from [1] states: Let <i>A</i> be an <img height=15 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form23_nxn.png"/> symmetric matrix. Denote by 
+<img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form24_eig.png"/> its sorted eigenvalues, and by <i>u</i><sup>1</sup>,...,<i>u<sup>n</sup></i> the corresponding eigenvectors. Then set of vectors <i>u</i><sup>1</sup>,...,<i>u<sup>p</sup></i> is the maximizer of the constrained maximization problem
 
-<img height=77 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form25_17.png"/>
+<img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form25_17.png"/>
 
 subject to: 
 
-<img height=36 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form26_18.png"/>
+<img height=36 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form26_18.png"/>
 
 In accordance with (14), (12) and (6) we can write
 
-<img height=170 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form27_19.png"/>
+<img height=170 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form27_19.png"/>
 
-<img height=190 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form28_20.png"/>
+<img height=190 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form28_20.png"/>
 
 Matrices (13) and (16) are symmetrical. It means that matrix
 
-<img height=18 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form29_21.png"/>
+<img height=18 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form29_21.png"/>
 
 is symmetrical too because property (1):
 
-<img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form30_sym.png"/>
+<img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form30_sym.png"/>
 
 In accordance with Theorem II.1 from [1] we can conclude that solution of problems (10) and (11) are the set of the <i>p</> eigenvectors of matrix <i>A</i> with greatest values of eigenvalues. For problem (10) matrix <i>A</i> is
 
-<img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form31_22.png"/>
+<img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form31_22.png"/>
 
-where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form32_LC.png"/> is defined by formula (13) and for problem (11) matrix <i>A</i> is
+where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form32_LC.png"/> is defined by formula (13) and for problem (11) matrix <i>A</i> is
 
-<img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form33_23.png"/>
+<img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form33_23.png"/>
 
-where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form34_LP.png"/> is defined by formula (16).
+where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form34_LP.png"/> is defined by formula (16).
 
 ## <a name="L4">Generalisation of Advanced supervised PCA
 
 In previous section Advanced supervised PCA for problem with two classes is defined for problem with two classes. To generalize this method for k classes we need to define: <i>L<sub>i</sub></i> is index of points with label <i>i</i> (points of class <i>i</i>). Functions of interest are
 
-<img height=150 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form35_2425.png"/>
+<img height=150 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form35_2425.png"/>
 
 where <i>D<sub>B</sub></i> is
 
-<img height=88 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form36_26.png"/>
+<img height=88 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form36_26.png"/>
 
 Laplacian matrices for problems (24) and (25) are defined as
 
-<img height=375 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form37_2728.png"/>
+<img height=375 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form37_2728.png"/>
 
 ## <a name="L5">Criteria of cluster validity
 There are several types of cluster validity measures [2]: external, internal and relative. External criteria compare result of clustering algorithm application with a priori knowledge of classes. Internal criteria evaluate quality of clustering structure by data only. Relative criteria compare results of application of two clustering algorithms.
@@ -155,55 +155,55 @@ Let us define several useful values:
 
 Mean of class is
 
-<img height=75 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form38_29.png"/>
+<img height=75 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form38_29.png"/>
 
 Sum of squared class error is
 
-<img height=66 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form39_30.png"/>
+<img height=66 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form39_30.png"/>
 
 Class covariance is
 
-<img height=73 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form40_31.png"/>
+<img height=73 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form40_31.png"/>
 
 ### <a name="L51">Caliński and Harabasz index
 Caliński and Harabasz index [5] (greater means better) is defined as:
 
-<img height=165 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form41_32.png"/>
+<img height=165 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form41_32.png"/>
 
 ### <a name="L52">The Davies - Bouldin index
 The Davies - Bouldin index [6] (less means better):
 
-<img height=170 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form42_33.png"/>
+<img height=170 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form42_33.png"/>
 
 ### <a name="L53">The Dunn index family
 In this study the Dunn index family [7] includes 12 criteria (greater means better):
 
-<img height=75 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form43_34.png"/>
+<img height=75 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form43_34.png"/>
 
 where <i>D</i>(<i>L<sub>i</sub>, L<sub>j</sub></i> ) is distance between two classes and can be calculated by one of the following formulas
 
-<img height=210 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form44_dist.png"/>
+<img height=210 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form44_dist.png"/>
 
 and <i>diam</i>(<i>L<sub>i</sub></i>) is diameter of class and can be calculated as
 
-<img height=182 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form45_diam.png"/>
+<img height=182 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form45_diam.png"/>
 
 ### <a name="L54">Fuzzy hypervolume
 Fuzzy hypervolume [8] (less means better):
 
-<img height=77 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form46_35.png"/>
+<img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form46_35.png"/>
 
 Unfortunately this criterion cannot be used because there is no MatLab implementation of determinant with appropriate accuracy.
 
 ### <a name="L55">The Xie - Beni index
 The Xie - Beni index [9] (less means better):
 
-<img height=87 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form47_36.png"/>
+<img height=87 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form47_36.png"/>
 
 ### <a name="L56">The Fukuyama - Sugeno index
 The Fukuyama - Sugeno index [10] (less means better),
 
-<img height=77 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form48_37.png"/>
+<img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form48_37.png"/>
 
 ## <a name="L6">Cluster separation with Advanced supervised PCA
 In problems (25) and (26) we have one free parameters α. If α=-1 then we have problems which are very similar to standard PCA. For α=0 we have binary supervised PCA [3]. For positive α we have new behaviour.
@@ -221,34 +221,34 @@ SupervisedPCATestGeneratorND( 10, 3, 100, 20, 1, 0.3, [2, 3]).
 ### <a name="L61">Artificial set 1
 Changing of projections onto horizontal line (the first PC) for different α is presented in Figure 1. Figure 2 shows graphs of different measures of cluster validity for one dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.6≤α≤0.67. 
 
-<img height=130 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form49_f1.png"/>
+<img height=130 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form49_f1.png"/>
 
 Figure 1. Changing of projections onto the first principal component (horizontal axis) for different values of α: a -1, b 0, c 0.61, d 0.63, e 0.65
 
-<img height=200 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form50_f2.png"/>
+<img height=200 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form50_f2.png"/>
 
 Figure 2. Cluster validity criteria for different α for one dimensional projection of artificial data set: a Caliński and Harabasz index, b Davies - Bouldin index (blue), Xie - Beni index (red) and Fuzzy hypervolume (yellow), c Fukuyama - Sugeno index and d, e and f Dunn index with different measures of distance between clusters and diameter of cluster.
 
-<img height=270 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form51_f3.png"/>
+<img height=270 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form51_f3.png"/>
 
 Figure 3. Cluster validity criteria for different α for two dimensional projection of artificial data set: a Caliński and Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f, g and h Dunn index with different measures of distance between clusters and diameter of cluster.
 
 Figure 3 shows graphs of different measures of cluster validity for two dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.98≤α≤1. Figure 4 shows graphs of different measures of cluster validity for tree dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.98≤α≤1.
 
-<img height=270 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form52_f4.png"/>
+<img height=270 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form52_f4.png"/>
 
 Figure 4. Cluster validity criteria for different α for three dimensional projection of artificial data set: a Caliński and Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f, g and h Dunn index with different measures of distance between clusters and diameter of cluster.
 
 Figure 5 shows changing of cluster validity criteria for artificial dataset for different dimension of projection. We can see that the best result corresponds to one dimensional projection. It is true for the first artificial data set.
 
-<img height=270 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form53_f5.png"/>
+<img height=270 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form53_f5.png"/>
 
 Figure 5. Graph of validity criteria for different dimensions for α=10.
 
 ### <a name="L62">Artificial set 2
 Figure 6 shows graphs of different measures of cluster validity for one dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity. Values of optimal α for each measure are presented in Table 1. Corresponding one dimensional projections are presented in Figure 7.
 
-<img height=440 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form54_f6.png"/>
+<img height=440 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form54_f6.png"/>
 
 Figure 6. Cluster validity criteria for different α for one dimensional projection of artificial data set: a Caliński-Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume, e Fukuyama - Sugeno index and f-q Dunn index with different measures of distance between clusters and diameter of cluster.
 
@@ -265,13 +265,13 @@ Table 1. Optimal α for different cluster validity criteria for one dimensional 
 <tr><td>Xie-Beni index</td><td>c</td><td>2.67</td><td></td><td>Dunn index 9</td><td>n</td><td>50</tr>
 <tr><td>Dunn index 12</td><td>q</td><td>2.93</td></tr></table>
 
-<img height=615 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form55_f7.png"/>
+<img height=615 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form55_f7.png"/>
 
 Figure 7. Changing of projections onto the first principal component (horizontal axis) for different values of α: a 0.13, b 0.52, c 1, d 1.32, e 1.65, f 2.67, g 2.93, h 3.33 and i 50.
 
 Figure 8 shows graphs of different measures of cluster validity for two dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity. Values of optimal α for each measure are presented in Table 2. Corresponding two dimensional projections are presented in Figure 9.
 
-<img height=450 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form56_f8.png"/>
+<img height=450 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form56_f8.png"/>
 
 Figure 8. Cluster validity criteria for different α for two dimensional projection of artificial data set: a Caliński-Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f-q Dunn index with different measures of distance between clusters and diameter of cluster.
 
@@ -288,13 +288,13 @@ Table 2. Optimal α for different cluster validity criteria
 <tr><td>Dunn index 10</td><td>o</td><td>1.48</td><td></td><td>Dunn index 9</td><td>n</td><td>50</tr>
 <tr><td>Davies-Bouldin index</td><td>b</td><td>1.52</tr></table>
 
-<img height=630 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form57_f9.png"/>
+<img height=630 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form57_f9.png"/>
 
 Figure 9. Changing of projections onto the first two principal component (horizontal axis corresponds to the first component and vertical axis corresponds to the second component) for different values of α: a -1, b -0.82, c 1, d 1.48, e 1.52, f 1.68, g 22.56 and h 50.
 
 The best result of manual search of separated clusters is presented in Figure 10 and comparison of cluster validity criteria is presented in Table 3. We can see that manual finding contains three isolated clusters but this structure is worse than projections which are presented in Figure 9 for all criteria. Unfortunately we cannot use manual search for high dimensional data.
 
-<img height=180 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form58_f10.png"/>
+<img height=180 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form58_f10.png"/>
 
 Figure 10. The best result of manual search of separated clusters in 2D projections
 
@@ -322,11 +322,11 @@ Table 3. Comparison of cluster validity criteria for automatic and manual search
 ### <a name="L63">Breast cancer data set
 Visualisation of Breast cancer dataset is presented in Figure 11 and Figure 12.
 
-<img height=180 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form59_f11.png"/>
+<img height=180 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form59_f11.png"/>
 
 Figure 11. Projections of Breast cancer data onto space of the two first advanced principal components for different value of α: a) -1, b) 0 (supervised PCA) c) 1 and d) 5
 
-<img height=180 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form60_f12.png"/>
+<img height=180 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form60_f12.png"/>
 
 Figure 12. Breast cancer database: a in space of the two first features, b in the space of the two first usual PC, and c in the space of the two first supervised PCs
 
