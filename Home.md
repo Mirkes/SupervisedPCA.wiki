@@ -86,7 +86,7 @@ Let us consider target functional in form
 
 <img height=75 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f9.png"/>
 
-where <i>D<sub>B</sub></i> is mean squared distance between points of different classes and <i>D<sub>W<sub>i</sub></sub> is mean squared distance between points of class i:
+where <i>D<sub>B</sub></i> is mean squared distance between points of different classes and <i>D<sub>W<sub>i</sub></sub></i> is mean squared distance between points of class <i>i</i>:
 
 <img height=88 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form36_26.png"/>
 
