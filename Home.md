@@ -459,6 +459,7 @@ Table 4. Eigenvalues of matrix (22) for two value of Î± for three data set
 
 ## <a name="L8">Required number of PCs
 Let us consider problem:
+
 <img height=75 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f9.png"/>
 
 where <i>D<sub>B</sub></i> is mean squared distance between points of different classes and <i>D<sub>W<sub>i</sub></sub></i> is mean squared distance between points of class <i>i</i>:
@@ -471,17 +472,17 @@ and
 
 and α is parameter which define relative cost of closeness of points of the same class in comparison to distance of points of different classes.
 
-It was shown that this problem is equivalent to 
-D_B=1/(∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒|L_r ||L_s | ) ∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒∑_(i∈L_r)▒∑_(j∈L_s)▒‖P_V (x^i )-P_V (x^j )‖^2 
-and
-D_(W_k )=2/|L_k |(|L_k |-1)  ∑_(i∈L_k)▒∑_(i>j∈L_k)▒‖P_V (x^i )-P_V (x^j )‖^2 .
-It was shown that (35) can be rewritten in form
-D_C=D_B-α/k ∑_(i=1)^k▒D_(W_i ) =∑_(r=1)^p▒〖y_r^' Λy_r 〗,	(50)
+It was shown that this problem is equivalent to
 
-where y_i is projection of matrix X onto vector v^i:
-y_i=Xv^i,y_i^j=(x^j,v^i ),y^i=x^i V=P_V (x^i).
-In [3] is proven that solution V of problem (49) is the set of the first p eigenvectors of matrix 
-A=X^' ΛX.	(51)
+<img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form80_f1.png"/>
+
+where <i>y<sub>i</sub></i> is projection of matrix <i>X</i> onto vector <i>v<sup>i</sup></i>:
+
+<img height=31 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form18_12.png"/>
+
+In [3] is proven that solution <i>V</i> of problem is the set of the first <i>p</i> eigenvectors of matrix 
+
+<img height=18 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form29_21.png"/>
 
 It means that we can consider summands in right hand side of (50) separately. Let us denote ordered eigenvalues of matrix A as σ_1≥⋯≥σ_m. Numbering of eigenvalues is corresponds to numbering of eigenvectors. Let us consider one summand of (50)
 y_r^' Λy_r=(Xv^r )^' ΛXv^r=〖v^r〗^' X^' ΛXv^r=〖v^r〗^' Av^r=〖v^r〗^' σ_r v^r=σ_r.	(52)
