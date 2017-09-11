@@ -83,13 +83,16 @@ We want to find linear manifold in which distances between points of different c
 This problem is considered in [1] and [2]. In formulas derivation we follows approach of [3].
 
 Let us consider target functional in form
-<img height=150 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f9.png"/>
 
-where <i>D<sub>B is mean squared distance between points of different classes and D_(W_i ) is mean squared distance between points of class i:
-D_B=1/(∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒|L_r ||L_s | ) ∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒∑_(i∈L_r)▒∑_(j∈L_s)▒‖P_V (x^i )-P_V (x^j )‖^2 	(7)
+<img height=75 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f9.png"/>
+
+where <i>D<sub>B</sub></i> is mean squared distance between points of different classes and <i>D<sub>W<sub>i</sub></sub> is mean squared distance between points of class i:
+
+<img height=88 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form36_26.png"/>
 
 and
-D_(W_k )=2/|L_k |(|L_k |-1)  ∑_(i∈L_k)▒∑_(i>j∈L_k)▒‖P_V (x^i )-P_V (x^j )‖^2 ,	(8)
+
+<img height=73 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form15_9.png"/>
 
 and α is parameter which define relative cost of closeness of points of the same class in comparison to distance of points of different classes.
 Properties of ASPCA are described in section “Required number of PCs”.
