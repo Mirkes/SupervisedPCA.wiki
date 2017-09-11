@@ -17,6 +17,7 @@ Welcome to the Advanced supervised PCA function SupervisedPCA Wiki
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L62"><b>&nbsp;&nbsp;&nbsp;&nbsp;Artificial set 2</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L63"><b>&nbsp;&nbsp;&nbsp;&nbsp;Breast cancer data set</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L7"><b>Method behaviour investigation</a><br>
+<a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L8"><b>Required number of PCs</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#Lref"><b>References</a><br>
 
 ## <a name="L1">PCA problem
@@ -455,6 +456,42 @@ Table 4. Eigenvalues of matrix (22) for two value of Î± for three data set
 <tr><td>28</td><td>3.52Ã—10<sup>-14</sup></td><td>-4.34Ã—10<sup>-15</sup></td></tr>
 <tr><td>29</td><td>2.51Ã—10<sup>-14</sup></td><td>-2.15Ã—10<sup>-14</sup></td></tr>
 <tr><td>30</td><td>8.40Ã—10<sup>-15</sup></td><td>-1.60Ã—10<sup>-14</sup></td></tr></table>
+
+## <a name="L8">Required number of PCs
+Let us consider problem:
+<img height=75 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f9.png"/>
+
+where <i>D<sub>B</sub></i> is mean squared distance between points of different classes and <i>D<sub>W<sub>i</sub></sub></i> is mean squared distance between points of class <i>i</i>:
+
+<img height=88 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form36_26.png"/>
+
+and
+
+<img height=73 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form15_9.png"/>
+
+and α is parameter which define relative cost of closeness of points of the same class in comparison to distance of points of different classes.
+
+It was shown that this problem is equivalent to 
+D_B=1/(∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒|L_r ||L_s | ) ∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒∑_(i∈L_r)▒∑_(j∈L_s)▒‖P_V (x^i )-P_V (x^j )‖^2 
+and
+D_(W_k )=2/|L_k |(|L_k |-1)  ∑_(i∈L_k)▒∑_(i>j∈L_k)▒‖P_V (x^i )-P_V (x^j )‖^2 .
+It was shown that (35) can be rewritten in form
+D_C=D_B-α/k ∑_(i=1)^k▒D_(W_i ) =∑_(r=1)^p▒〖y_r^' Λy_r 〗,	(50)
+
+where y_i is projection of matrix X onto vector v^i:
+y_i=Xv^i,y_i^j=(x^j,v^i ),y^i=x^i V=P_V (x^i).
+In [3] is proven that solution V of problem (49) is the set of the first p eigenvectors of matrix 
+A=X^' ΛX.	(51)
+
+It means that we can consider summands in right hand side of (50) separately. Let us denote ordered eigenvalues of matrix A as σ_1≥⋯≥σ_m. Numbering of eigenvalues is corresponds to numbering of eigenvectors. Let us consider one summand of (50)
+y_r^' Λy_r=(Xv^r )^' ΛXv^r=〖v^r〗^' X^' ΛXv^r=〖v^r〗^' Av^r=〖v^r〗^' σ_r v^r=σ_r.	(52)
+
+It means that we can rewrite (50) as
+D_C=D_B-α/k ∑_(i=1)^k▒D_(W_i ) =∑_(r=1)^p▒〖y_r^' Λy_r 〗=∑_(r=1)^p▒〖σ_r.〗	(53)
+
+Form (53) demonstrates principal distinctions of ASPCA and PCA:
+	For usual PCA all eigenvalues of corresponding matrix ate positive but for ASPCA it is not correct.
+	 For usual PCA increasing of number of PCs always means increasing of target functional but for ASPCA it is true only until corresponding eigenvalues are positive.
 
 ## <a name="Lref">References
 1.	Gorban, Alexander N., Zinovyev, Andrei Y. â€œPrincipal Graphs and Manifoldsâ€, Chapter 2 in: Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods, and Techniques, Emilio Soria Olivas et al. (eds), IGI Global, Hershey, PA, USA, 2009, pp. 28-59.
