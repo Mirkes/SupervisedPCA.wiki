@@ -474,7 +474,10 @@ and α is parameter which define relative cost of closeness of points of the sam
 
 It was shown that this problem is equivalent to
 
+(38)&nbsp;&nbsp;&nbsp;&nbsp;
+<sub><sub><sub><sub><sub><sub>
 <img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form80_f1.png"/>
+</sub></sub></sub></sub></sub></sub>
 
 where <i>y<sub>i</sub></i> is projection of matrix <i>X</i> onto vector <i>v<sup>i</sup></i>:
 
@@ -484,15 +487,17 @@ In [3] is proven that solution <i>V</i> of problem is the set of the first <i>p<
 
 <img height=18 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form29_21.png"/>
 
-It means that we can consider summands in right hand side of (50) separately. Let us denote ordered eigenvalues of matrix A as σ_1≥⋯≥σ_m. Numbering of eigenvalues is corresponds to numbering of eigenvectors. Let us consider one summand of (50)
-y_r^' Λy_r=(Xv^r )^' ΛXv^r=〖v^r〗^' X^' ΛXv^r=〖v^r〗^' Av^r=〖v^r〗^' σ_r v^r=σ_r.	(52)
+It means that we can consider summands in right hand side of (38) separately. Let us denote ordered eigenvalues of matrix <i>A</i> as &sigma;<sub>1</sub>&ge;...&ge;&sigma;<sub>m</sub>. Numbering of eigenvalues is corresponds to numbering of eigenvectors. Let us consider one summand of (38)
 
-It means that we can rewrite (50) as
-D_C=D_B-α/k ∑_(i=1)^k▒D_(W_i ) =∑_(r=1)^p▒〖y_r^' Λy_r 〗=∑_(r=1)^p▒〖σ_r.〗	(53)
+<img height=30 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form80_f2.png"/>
 
-Form (53) demonstrates principal distinctions of ASPCA and PCA:
-	For usual PCA all eigenvalues of corresponding matrix ate positive but for ASPCA it is not correct.
-	 For usual PCA increasing of number of PCs always means increasing of target functional but for ASPCA it is true only until corresponding eigenvalues are positive.
+It means that we can rewrite (38) as
+
+<img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form80_f3.png"/>
+
+The last formula demonstrates principal distinctions of ASPCA and PCA:
+1. For usual PCA all eigenvalues of corresponding matrix ate positive but for ASPCA it is not correct.
+2. For usual PCA increasing of number of PCs always means increasing of target functional but for ASPCA it is true only until corresponding eigenvalues are positive.
 
 ## <a name="Lref">References
 1.	Gorban, Alexander N., Zinovyev, Andrei Y. â€œPrincipal Graphs and Manifoldsâ€, Chapter 2 in: Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods, and Techniques, Emilio Soria Olivas et al. (eds), IGI Global, Hershey, PA, USA, 2009, pp. 28-59.
