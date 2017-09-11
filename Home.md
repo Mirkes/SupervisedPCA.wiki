@@ -59,7 +59,7 @@ In this paper we use the third definition of PCA problem.
 
 Standard PCA is implemented in SupervisedPCA function. To use standard PCA it is necessary to specify 'usual' in the parameter kind. It is necessary to stress that fastest PCA function is svd and SupervisedPCA is essentially slower.
 
-There are many generalisation of PCA [1]. In SupervisedPCA we implement four of them.
+There are many generalisation of PCA [1]. In SupervisedPCA we implement four of them. In this section we consider problem of search of <i>p</i> principal components.
 
 <b>Normalised PCA</b> [3] requires value 'norm' in the parameter kind. This generalisation is one of the possible weighted PCA with weights equal one divide by distance between points:
 
@@ -71,22 +71,21 @@ Let us change requirement of maximal sum of squared distances of projection of d
 
 <img height=150 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f7.png"/>
 
-D_B=1/(∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒|L_r ||L_s | ) ∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒∑_(i∈L_r)▒∑_(j∈L_s)▒‖∑_(r=1)^k▒〖(x^i,v^r ) v^r 〗-∑_(r=1)^k▒〖(x^j,v^r ) v^r 〗‖^2 .	(7)
-
 To use supervised PCA it is necessary to specify value 'super' in parameter kind of SupervisedPCA.
 Supervised normalised PCA combines both ideas of supervised and normalised PCA:
 
 <img height=150 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f8.png"/>
 
-D_supernorm=1/(∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒|L_r ||L_s | )×∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒∑_(i∈L_r)▒∑_(j∈L_s)▒〖1/‖x^i-x^j ‖  ‖∑_(r=1)^k▒〖(x^i,v^r ) v^r 〗-∑_(r=1)^k▒〖(x^j,v^r ) v^r 〗‖^2 〗.	(7)
-
 The most sophisticated method is Advanced supervised PCA (ASPCA) which is described below. To use ASPCA it is necessary to specify value of α in parameter kind.
-We want to find linear manifold in which distances between points of different classes are big and distances between points of the same class are small.
-This problem is considered in [1] and [2]. In formulas derivation we follows approach of [3].
-Let us consider target functional in form
-D_C=D_B-α/k ∑_(i=1)^k▒D_(W_i ) →max,	(6)
 
-where D_B is mean squared distance between points of different classes and D_(W_i ) is mean squared distance between points of class i:
+We want to find linear manifold in which distances between points of different classes are big and distances between points of the same class are small.
+
+This problem is considered in [1] and [2]. In formulas derivation we follows approach of [3].
+
+Let us consider target functional in form
+<img height=150 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f9.png"/>
+
+where <i>D<sub>B is mean squared distance between points of different classes and D_(W_i ) is mean squared distance between points of class i:
 D_B=1/(∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒|L_r ||L_s | ) ∑_(r=1)^(k-1)▒∑_(s=r+1)^k▒∑_(i∈L_r)▒∑_(j∈L_s)▒‖P_V (x^i )-P_V (x^j )‖^2 	(7)
 
 and
