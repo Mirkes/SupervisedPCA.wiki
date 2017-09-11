@@ -28,7 +28,7 @@ This problem is considered in [1] and [2]. In formulas derivation we follows app
 ## <a name="L2">Property of Laplacian matrix
 Let us have Laplacian matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form02_Lambda.png"/>:
 
-<img height=60 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form03_1.png"/>
+<img height=60 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form03_1.png"/>
 
 Let us have data matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/blob/master/WikiFigures/form01_X.png"/>. Each vector <i>x<sup>i</sup></i> is row of matrix _X_.
 
