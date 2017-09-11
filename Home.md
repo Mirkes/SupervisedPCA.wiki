@@ -317,17 +317,17 @@ Figure 1. Changing of projections onto the first principal component (horizontal
 
 <img height=200 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form50_f2.png"/>
 
-Figure 2. Cluster validity criteria for different <i>&alpha;</i> for one dimensional projection of artificial data set: a CaliÅ„ski and Harabasz index, b Davies - Bouldin index (blue), Xie - Beni index (red) and Fuzzy hypervolume (yellow), c Fukuyama - Sugeno index and d, e and f Dunn index with different measures of distance between clusters and diameter of cluster.
+Figure 2. Cluster validity criteria for different <i>&alpha;</i> for one dimensional projection of artificial data set: a Cali&nacute;ski and Harabasz index, b Davies - Bouldin index (blue), Xie - Beni index (red) and Fuzzy hypervolume (yellow), c Fukuyama - Sugeno index and d, e and f Dunn index with different measures of distance between clusters and diameter of cluster.
 
 <img height=270 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form51_f3.png"/>
 
-Figure 3. Cluster validity criteria for different <i>&alpha;</i> for two dimensional projection of artificial data set: a CaliÅ„ski and Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f, g and h Dunn index with different measures of distance between clusters and diameter of cluster.
+Figure 3. Cluster validity criteria for different <i>&alpha;</i> for two dimensional projection of artificial data set: a Cali&nacute;ski and Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f, g and h Dunn index with different measures of distance between clusters and diameter of cluster.
 
 Figure 3 shows graphs of different measures of cluster validity for two dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.98â‰¤<i>&alpha;</i>â‰¤1. Figure 4 shows graphs of different measures of cluster validity for tree dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.98â‰¤<i>&alpha;</i>â‰¤1.
 
 <img height=270 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form52_f4.png"/>
 
-Figure 4. Cluster validity criteria for different <i>&alpha;</i> for three dimensional projection of artificial data set: a CaliÅ„ski and Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f, g and h Dunn index with different measures of distance between clusters and diameter of cluster.
+Figure 4. Cluster validity criteria for different <i>&alpha;</i> for three dimensional projection of artificial data set: a Cali&nacute;ski and Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f, g and h Dunn index with different measures of distance between clusters and diameter of cluster.
 
 Figure 5 shows changing of cluster validity criteria for artificial dataset for different dimension of projection. We can see that the best result corresponds to one dimensional projection. It is true for the first artificial data set.
 
@@ -340,13 +340,13 @@ Figure 6 shows graphs of different measures of cluster validity for one dimensio
 
 <img height=440 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form54_f6.png"/>
 
-Figure 6. Cluster validity criteria for different <i>&alpha;</i> for one dimensional projection of artificial data set: a CaliÅ„ski-Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume, e Fukuyama - Sugeno index and f-q Dunn index with different measures of distance between clusters and diameter of cluster.
+Figure 6. Cluster validity criteria for different <i>&alpha;</i> for one dimensional projection of artificial data set: a Cali&nacute;ski-Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume, e Fukuyama - Sugeno index and f-q Dunn index with different measures of distance between clusters and diameter of cluster.
 
 Table 1. Optimal <i>&alpha;</i> for different cluster validity criteria for one dimensional projections
 
 <table><tr><td>Cluster validity criterion</td><td>Fig</td><td><i>&alpha;</i></td><td></td><td>Cluster validity criterion</td><td>Fig</td><td><i>&alpha;</i></tr>
 <tr><td>Dunn index 8</td><td>m</td><td>0.13</td><td></td><td>Davies-Bouldin index</td><td>b</td><td>3.33</tr>
-<tr><td>Dunn index 5</td><td>j</td><td>0.52</td><td></td><td>CaliÅ„ski-Harabasz index</td><td>a</td><td>50</tr>
+<tr><td>Dunn index 5</td><td>j</td><td>0.52</td><td></td><td>Cali&nacute;ski-Harabasz index</td><td>a</td><td>50</tr>
 <tr><td>Fuzzy hypervolume</td><td>d</td><td>1</td><td></td><td>Fukuyama-Sugeno index</td><td>e</td><td>50</tr>
 <tr><td>Dunn index 11</td><td>p</td><td>1.32</td><td></td><td>Dunn index 1</td><td>f</td><td>50</tr>
 <tr><td>Dunn index 4</td><td>i</td><td>1.65</td><td></td><td>Dunn index 2</td><td>g</td><td>50</tr>
@@ -363,7 +363,7 @@ Figure 8 shows graphs of different measures of cluster validity for two dimensio
 
 <img height=450 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form56_f8.png"/>
 
-Figure 8. Cluster validity criteria for different <i>&alpha;</i> for two dimensional projection of artificial data set: a CaliÅ„ski-Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f-q Dunn index with different measures of distance between clusters and diameter of cluster.
+Figure 8. Cluster validity criteria for different <i>&alpha;</i> for two dimensional projection of artificial data set: a Cali&nacute;ski-Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f-q Dunn index with different measures of distance between clusters and diameter of cluster.
 
 Table 2. Optimal <i>&alpha;</i> for different cluster validity criteria
 
@@ -371,7 +371,7 @@ Table 2. Optimal <i>&alpha;</i> for different cluster validity criteria
 <tr><td>Dunn index 5</td><td>j</td><td>-1</td><td></td><td>Xie-Beni index</td><td>c</td><td>1.52</tr>
 <tr><td>Dunn index 7</td><td>l</td><td>-1</td><td></td><td>Dunn index 4</td><td>i</td><td>1.68</tr>
 <tr><td>Dunn index 8</td><td>m</td><td>-1</td><td></td><td>Dunn index 6</td><td>k</td><td>22.56</tr>
-<tr><td>Dunn index 12</td><td>q</td><td>-1</td><td></td><td>CaliÅ„ski-Harabasz index</td><td>a</td><td>50</tr>
+<tr><td>Dunn index 12</td><td>q</td><td>-1</td><td></td><td>Cali&nacute;ski-Harabasz index</td><td>a</td><td>50</tr>
 <tr><td>Dunn index 2</td><td>g</td><td>-0.82</td><td></td><td>Fukuyama-Sugeno index</td><td>e</td><td>50</tr>
 <tr><td>Dunn index 11</td><td>p</td><td>-0.82</td><td></td><td>Dunn index 1</td><td>f</td><td>50</tr>
 <tr><td>Fuzzy hypervolume</td><td>d</td><td>1</td><td></td><td>Dunn index 3</td><td>h</td><td>50</tr>
@@ -391,7 +391,7 @@ Figure 10. The best result of manual search of separated clusters in 2D projecti
 Table 3. Comparison of cluster validity criteria for automatic and manual search
 
 <table><tr><td>Criterion</td><td>Fig</td><td>Automatic</td><td>Manual</tr>
-<tr><td>CaliÅ„ski-Harabasz index</td><td>a</td><td>3972.823</td><td>50.779</tr>
+<tr><td>Cali&nacute;ski-Harabasz index</td><td>a</td><td>3972.823</td><td>50.779</tr>
 <tr><td>Davies-Bouldin index</td><td>b</td><td>3.694</td><td>7.761</tr>
 <tr><td>Xie-Beni index</td><td>c</td><td>0.007</td><td>0.030</tr>
 <tr><td>Fuzzy hypervolume</td><td>d</td><td>-204.869</td><td>-63.241</tr>
