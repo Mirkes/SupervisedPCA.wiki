@@ -455,7 +455,7 @@ Table 4. Eigenvalues of matrix (22) for two value of Î± for three data set
 <tr><td>27</td><td>4.70Ã—10<sup>-14</sup></td><td>-3.18Ã—10<sup>-14</sup></td></tr>
 <tr><td>28</td><td>3.52Ã—10<sup>-14</sup></td><td>-4.34Ã—10<sup>-15</sup></td></tr>
 <tr><td>29</td><td>2.51Ã—10<sup>-14</sup></td><td>-2.15Ã—10<sup>-14</sup></td></tr>
-<tr><td>30</td><td>8.40Ã—10<sup>-15</sup></td><td>-1.60Ã—10<sup>-14</sup></td></tr></table>
+<tr><td>30</td><td>8.40&times;10<sup>-15</sup></td><td>-1.60Ã—10<sup>-14</sup></td></tr></table>
 
 ## <a name="L8">Required number of PCs
 Let us consider problem:
