@@ -1,6 +1,7 @@
 Welcome to the Advanced supervised PCA function SupervisedPCA Wiki
 ## Contents
-<a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L1"><b>Problem</a><br>
+<a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L1"><b>PCA problem</a><br>
+<a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L15"><b>PCA generalisation</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L2"><b>Property of Laplacian matrix</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L3"><b>Advanced supervised PCA</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L4"><b>Generalisation of Advanced supervised PCA</a><br>
@@ -18,12 +19,64 @@ Welcome to the Advanced supervised PCA function SupervisedPCA Wiki
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L7"><b>Method behaviour investigation</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#Lref"><b>References</a><br>
 
-## <a name="L1">Problem
-Let us consider set of points 
-<img height=25 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form01_X.png"/>
-with several labels (classes). We want to find linear manifold in which distances between points of different classes are big and distances between points of the same class are small.
+## <a name="L1">PCA problem
 
+Let us consider set of points <img height=25 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form01_X.png"/> where each row <i>x<sup>i</sup></i> of matrix X is one observation. Let us points are centred: ?_(i=1)^n¦x^i =0.
+There are four standard definitions of Principal Components (PC) [1].
+Let us consider a linear manifold M_k of dimension k in the parametric form M_k  = {v^0+ß_1  v^1+?+ ß_k  v^k¦ß_i?R},v^0?R^m, and {v^1,…,v^k  } is a set of orthonormal vectors in R^m. Let us denote dot product as (·,·).
+It can be easily shown that for centred data we always have v^0=0.
+Definition of PCA problem #1 (data approximation by lines and planes): PCA problem consists in finding such sequence M_k,k=1,…,p that the sum of squared distances from data points to their orthogonal projections on M_k is minimal over all linear manifolds of dimension k embedded in R^m:
+D_(1,k)=?_(i=1)^n¦?x^i-?_(r=1)^k¦?(x^i,v^r ) v^r ??^2 ?"min".	(1)
+
+Definition of PCA problem #2 (variance maximisation): For a set of vectors X and for a given v_i, let us construct a one-dimensional distribution ?^i={ß:ß=(x,v^i ),x?X}. Then let us define empirical variance of X along v^i as var?(?_i ), where var?() is the standard empirical variance. PCA problem consists in finding such M_k that the sum of empirical variances of X along v^1,…,v^k would be maximal over all linear manifolds of dimension k embedded in R^m:
+D_(2,k)=?_(i=1)^k¦var??(?_i)? ?"max".	(2)
+
+Let us consider an orthogonal complement {v^(k+1),…,v^m} of the basis {v^1,…,v^k  }. Then an equivalent definition (minimization of residue variance) is 
+D_(2,k)=?_(i=k+1)^m¦var??(?_i)? ?"min".	(3)
+
+Definition of PCA problem #3 (mean point-to-point squared distance maximisation): PCA problem consists in finding such sequence of M_k that the mean point-to-point squared distance between the orthogonal projections of data points on M_k is maximal over all linear manifolds of dimension k embedded in R^m:
+D_(3,k)=?_(i,j=1)^n¦??_(r=1)^k¦?(x^i,v^r ) v^r ?-?_(r=1)^k¦?(x^j,v^r ) v^r ??^2 ?"max".	(4)
+
+Having in mind that all orthogonal projections onto lower-dimensional space lead to contraction of all point-to-point distances (except for some that do not change), this is equivalent to minimisation of mean squared distance distortion:
+D_(3,k)=?_(i,j=1)^n¦(?x^i-x^j ?^2-??_(r=1)^k¦?(x^i,v^r ) v^r ?-?_(r=1)^k¦?(x^j,v^r ) v^r ??^2 ) ?"min".	(5)
+
+Definition of PCA problem #4 (correlation cancellation): Find such an orthonormal basis {v^1,…,v^k  } in which the covariance matrix for x is diagonal. Evidently, in this basis the distributions (v^i,x) and (v^j,x), for i?j, have zero correlation.
+Equivalence of the above-mentioned definitions in the case of complete data and Euclidean space follows from Pythagorean Theorem and elementary algebra.
+
+
+## <a name="L15">PCA generalisation
+
+There are many generalisation of PCA. In this paper we consider only one, related to classification problem. Let us consider case when each point belongs to one of k classes L_1,…,L_k.
+We want to find linear manifold in which distances between points of different classes are big and distances between points of the same class are small.
 This problem is considered in [1] and [2]. In formulas derivation we follows approach of [3].
+Let us consider target functional in form
+D_C=D_B-a/k ?_(i=1)^k¦D_(W_i ) ?max,	(6)
+
+where D_B is mean squared distance between points of different classes and D_(W_i ) is mean squared distance between points of class i:
+D_B=1/(?_(r=1)^(k-1)¦?_(s=r+1)^k¦|L_r ||L_s | ) ?_(r=1)^(k-1)¦?_(s=r+1)^k¦?_(i?L_r)¦?_(j?L_s)¦?P_V (x^i )-P_V (x^j )?^2 	(7)
+
+and
+D_(W_k )=2/|L_k |(|L_k |-1)  ?_(i?L_k)¦?_(i>j?L_k)¦?P_V (x^i )-P_V (x^j )?^2 ,	(8)
+
+and a is parameter which define relative cost of closeness of points of the same class in comparison to distance of points of different classes.
+We call this method Advanced supervised PCA or ASPCA.
+Properties of ASPCA are described in section “Required number of PCs”.
+All formulas are derived below.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## <a name="L2">Property of Laplacian matrix
 Let us have Laplacian matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form02_Lambda.png"/>:
