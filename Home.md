@@ -188,7 +188,7 @@ for Laplacian matrix with elements
 
 Further we consider problem (10) because for problem (11) results are the same.
 
-<b>Theorem II.1</b> from [1] states: Let <i>A</i> be an <img height=15 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form23_nxn.png"/> symmetric matrix. Denote by 
+<b>Theorem II.1</b> from [3] states: Let <i>A</i> be an <img height=15 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form23_nxn.png"/> symmetric matrix. Denote by 
 <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form24_eig.png"/> its sorted eigenvalues, and by <i>u</i><sup>1</sup>,...,<i>u<sup>n</sup></i> the corresponding eigenvectors. Then set of vectors <i>u</i><sup>1</sup>,...,<i>u<sup>p</sup></i> is the maximizer of the constrained maximization problem
 
 <img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form25_17.png"/>
