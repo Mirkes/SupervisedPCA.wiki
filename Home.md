@@ -171,7 +171,7 @@ For optimization function (11) we have formula
 
 for Laplacian matrix with elements
 
-<img height=240 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form22_16.png"/>
+<img height=170 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form22_16.png"/>
 
 Further we consider problem (10) because for problem (11) results are the same.
 
