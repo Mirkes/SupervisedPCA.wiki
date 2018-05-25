@@ -198,7 +198,7 @@ is symmetrical too because property (1):
 
 <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form30_sym.png"/>
 
-In accordance with Theorem II.1 from [1] we can conclude that solution of problems (10) and (11) are the set of the <i>p</> eigenvectors of matrix <i>A</i> with greatest values of eigenvalues. For problem (10) matrix <i>A</i> is
+In accordance with Theorem II.1 from [1] we can conclude that solution of problems (10) and (11) are the set of the <i>p</i> eigenvectors of matrix <i>A</i> with greatest values of eigenvalues. For problem (10) matrix <i>A</i> is
 
 <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form31_22.png"/>
 
