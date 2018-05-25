@@ -283,7 +283,7 @@ The Fukuyama - Sugeno index [10] (less means better),
 <img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form48_37.png"/>
 
 ## <a name="L6">Cluster separation with Advanced supervised PCA
-In problems (25) and (26) we have one free parameter <i>&alpha;</i>. If <i>&alpha;</i>=-1 then we have problems which are very similar to standard PCA. For <i>&alpha;</i>=0 we have binary supervised PCA [3]. For positive <i>&alpha;</i> we have new behaviour.
+In problems (25) and (26) we have one free parameter <i>&alpha;</i>. If <i>&alpha;</i>=-1 then we have problems which are very similar to standard PCA. For <i>&alpha;</i>=0 we have simple supervised PCA [3]. For positive <i>&alpha;</i> we have new behaviour.
 
 Let us consider the changes of clusters separability with changing of parameter <i>&alpha;</i>. To estimate separability of clusters it is necessary to apply cluster validity measures described in previous section.
 
@@ -405,10 +405,10 @@ Figure 11. Projections of Breast cancer data onto space of the two first advance
 
 <img height=180 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form60_f12.png"/>
 
-Figure 12. Breast cancer database: a in space of the two first features, b in the space of the two first usual PC, and c in the space of the two first supervised PCs
+Figure 12. Breast cancer database: a in space of the two first features, b in the space of the two first usual PC, and c in the space of the two first advanced supervised PCs
 
 ## <a name="L7">Method behaviour investigation
-Table 4 contains eigenvalues of matrix (22) for two value of <i>&alpha;</i> for three data set. We can see that for artificial data sets for <i>&alpha;</i>=0.99 most of eigenvalues really equal to zero because value 10-16 belongs to interval of rounding error. Artificial 1 dataset is approximately one dimensional and Artificial 2 dataset is approximately two dimensional. We observe the same number of positive eigenvalues for these datasets when <i>&alpha;</i>=1. For <i>&alpha;</i>=5/3 all eigenvalues exclude one are negative. Value of <i>&alpha;</i> for which all eigenvalues become negative is different for different datasets: 7 for Breast cancer, 171 for Artificial 1 and 109 for Artificial 2.
+Table 4 contains eigenvalues of matrix (22) for two value of <i>&alpha;</i> for three data set. We can see that for artificial data sets for <i>&alpha;</i>=0.99 most of eigenvalues really equal to zero because value 10<sup>-16</sup> belongs to interval of rounding error. Artificial 1 dataset is approximately one dimensional and Artificial 2 dataset is approximately two dimensional. We observe the same number of positive eigenvalues for these datasets when <i>&alpha;</i>=1. For <i>&alpha;</i>=5/3 all eigenvalues exclude one are negative. Value of <i>&alpha;</i> for which all eigenvalues become negative is different for different datasets: 7 for Breast cancer, 171 for Artificial 1 and 109 for Artificial 2.
 
 Table 4. Eigenvalues of matrix (22) for two value of <i>&alpha;</i> for three data set
 <table><tr><td>Data set</td><td colspan="2">Breast cancer</td><td colspan="2">Artificial 1</td><td colspan="3">Artificial 2</td></tr>
