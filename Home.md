@@ -26,7 +26,7 @@ Let us consider set of points <img height=25 src="https://github.com/Mirkes/Supe
 
 There are four standard definitions of Principal Components (PC) [1].
 Let us consider a linear manifold <i>M<sub>k</sub></i> of dimension <i>k</i> in the parametric form <i>M<sub>k</sub></i>  = {<i>v<sup>0</sup>+b<sub>1</sub>v<sup>1</sup>+...+b<sub>k</sub>v<sup>k</sup></i>|<i>b<sub>i</sub>&isin;R</i>},
- <i>v<sup>k</sup>&isin;R<sup>m</sup></i>, and {<i>v<sup>1</sup>,...,v<sup>k</sup></i>} is a set of orthonormal vectors in R<sup>m</sup>. Let us denote dot product as (Â·,Â·).
+ <i>v<sup>k</sup>&isin;R<sup>m</sup></i>, and {<i>v<sup>1</sup>,...,v<sup>k</sup></i>} is a set of orthonormal vectors in R<sup>m</sup>. Let us denote dot product as (·,·).
 
 It can be easily shown that for centred data we always have <i>v<sup>0</sup></i>=0.
 
