@@ -67,17 +67,19 @@ There are many generalisation of PCA [1]. In SupervisedPCA we implement four of 
 <img height=90 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f6.png"/>
 
 This version of PCA is more robust and similar to PCA in <i>l<sub>1</sub></i> norm.
-Supervised PCA [3] is defined for classification problem. Let us consider case when each point belongs to one of <i>k</i> classes <i>L<sub>1</sub>,...,L<sub>k</sub></i>.
+
+<b>Supervised PCA</b> [3] is defined for classification problem. Let us consider case when each point belongs to one of <i>k</i> classes <i>L<sub>1</sub>,...,L<sub>k</sub></i>.
 Let us change requirement of maximal sum of squared distances of projection of data points onto linear manifold by consideration of pairs with points in different classes only:
 
 <img height=150 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f7.png"/>
 
 To use supervised PCA it is necessary to specify value 'super' in parameter kind of SupervisedPCA.
-Supervised normalised PCA combines both ideas of supervised and normalised PCA:
+
+<b>Supervised normalised PCA</b> combines both ideas of supervised and normalised PCA:
 
 <img height=150 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f8.png"/>
 
-The most sophisticated method is Advanced supervised PCA (ASPCA) which is described below. To use ASPCA it is necessary to specify value of α in parameter kind.
+The most sophisticated method is <b>Advanced supervised PCA (ASPCA)</b> which is described below. To use ASPCA it is necessary to specify value of α in parameter kind.
 
 We want to find linear manifold in which distances between points of different classes are big and distances between points of the same class are small.
 
@@ -100,21 +102,6 @@ Properties of ASPCA are described in section “Required number of PCs”.
 All formulas are derived below.
 It is necessary to stress that usual PCA is not partial case of ASAP but supervised PCA corresponds to ASPCA with α=0.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## <a name="L2">Property of Laplacian matrix
 Let us have Laplacian matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form02_Lambda.png"/>:
 
@@ -122,7 +109,7 @@ Let us have Laplacian matrix <img height=25 src="https://github.com/Mirkes/Super
 
 Let us have data matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form01_X.png"/>. Each vector <i>x<sup>i</sup></i> is row of matrix _X_.
 
-For any <i>x=</i>(<i>x</i><sup>1</sup>,â€¦,<i>x</i><sup><i>n</i></sup>) we can calculate
+For any <i>x=</i>(<i>x</i><sup>1</sup>,...,<i>x</i><sup><i>n</i></sup>) we can calculate
 
 <img height=330 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form04_2.png"/>
 
