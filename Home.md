@@ -26,7 +26,7 @@ Let us consider set of points <img height=25 src="https://github.com/Mirkes/Supe
 
 There are four standard definitions of Principal Components (PC) [1].
 Let us consider a linear manifold <i>M<sub>k</sub></i> of dimension <i>k</i> in the parametric form <i>M<sub>k</sub></i>  = {<i>v<sup>0</sup>+b<sub>1</sub>v<sup>1</sup>+...+b<sub>k</sub>v<sup>k</sup></i>|<i>b<sub>i</sub>&isin;R</i>},
- <i>v<sup>k</sup>&isin;R<sup>m</sup></i>, and {<i>v<sup>1</sup>,...,v<sup>k</sup></i>} is a set of orthonormal vectors in R<sup>m</sup>. Let us denote dot product as (�,�).
+ <i>v<sup>k</sup>&isin;R<sup>m</sup></i>, and {<i>v<sup>1</sup>,...,v<sup>k</sup></i>} is a set of orthonormal vectors in R<sup>m</sup>. Let us denote dot product as (·,·).
 
 It can be easily shown that for centred data we always have <i>v<sup>0</sup></i>=0.
 
@@ -79,7 +79,7 @@ To use supervised PCA it is necessary to specify value 'super' in parameter kind
 
 <img height=150 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form00_f8.png"/>
 
-The most sophisticated method is <b>Advanced supervised PCA (ASPCA)</b> which is described below. To use ASPCA it is necessary to specify value of α in parameter kind.
+The most sophisticated method is <b>Advanced supervised PCA (ASPCA)</b> which is described below. To use ASPCA it is necessary to specify value of Î± in parameter kind.
 
 We want to find linear manifold in which distances between points of different classes are big and distances between points of the same class are small.
 
@@ -97,10 +97,10 @@ and
 
 <img height=73 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form15_9.png"/>
 
-and α is parameter which define relative cost of closeness of points of the same class in comparison to distance of points of different classes.
-Properties of ASPCA are described in section “Required number of PCs”.
+and Î± is parameter which define relative cost of closeness of points of the same class in comparison to distance of points of different classes.
+Properties of ASPCA are described in section âRequired number of PCsâ.
 All formulas are derived below.
-It is necessary to stress that usual PCA is not partial case of ASAP but supervised PCA corresponds to ASPCA with α=0.
+It is necessary to stress that usual PCA is not partial case of ASAP but supervised PCA corresponds to ASPCA with Î±=0.
 
 ## <a name="L2">Property of Laplacian matrix
 Let us have Laplacian matrix <img height=25 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form02_Lambda.png"/>:
@@ -128,7 +128,7 @@ Let us consider centred data:
 
 <img height=76 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form07_5.png"/>
 
-Let us consider set of column vectors <img height=31 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form08_V.png"/> where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form09_delta.png"/> if <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form10_inej.png"/> and <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form11_delta.png"/> is Kroneckerâ€™s delta. Projection of data points onto <i>p</i> dimensional subspace is 
+Let us consider set of column vectors <img height=31 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form08_V.png"/> where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form09_delta.png"/> if <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form10_inej.png"/> and <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form11_delta.png"/> is KroneckerÃ¢â¬â¢s delta. Projection of data points onto <i>p</i> dimensional subspace is 
 
 <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form12_6.png"/>
 
@@ -243,7 +243,7 @@ Class covariance is
 <img height=73 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form40_31.png"/>
 
 ### <a name="L51">Cali&nacute;ski and Harabasz index
-CaliÅ„ski and Harabasz index [5] (greater means better) is defined as:
+CaliÃâski and Harabasz index [5] (greater means better) is defined as:
 
 <img height=165 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form41_32.png"/>
 
@@ -296,7 +296,7 @@ and
 SupervisedPCATestGeneratorND( 10, 3, 100, 20, 1, 0.3, [2, 3]). 
 
 ### <a name="L61">Artificial set 1
-Changing of projections onto horizontal line (the first PC) for different <i>&alpha;</i> is presented in Figure 1. Figure 2 shows graphs of different measures of cluster validity for one dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.6â‰¤<i>&alpha;</i>â‰¤0.67. 
+Changing of projections onto horizontal line (the first PC) for different <i>&alpha;</i> is presented in Figure 1. Figure 2 shows graphs of different measures of cluster validity for one dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.6Ã¢â°Â¤<i>&alpha;</i>Ã¢â°Â¤0.67. 
 
 <img height=130 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form49_f1.png"/>
 
@@ -310,7 +310,7 @@ Figure 2. Cluster validity criteria for different <i>&alpha;</i> for one dimensi
 
 Figure 3. Cluster validity criteria for different <i>&alpha;</i> for two dimensional projection of artificial data set: a Cali&nacute;ski and Harabasz index, b Davies - Bouldin index, c Xie - Beni index, d Fuzzy hypervolume (yellow), e Fukuyama - Sugeno index and f, g and h Dunn index with different measures of distance between clusters and diameter of cluster.
 
-Figure 3 shows graphs of different measures of cluster validity for two dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.98â‰¤<i>&alpha;</i>â‰¤1. Figure 4 shows graphs of different measures of cluster validity for tree dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.98â‰¤<i>&alpha;</i>â‰¤1.
+Figure 3 shows graphs of different measures of cluster validity for two dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.98Ã¢â°Â¤<i>&alpha;</i>Ã¢â°Â¤1. Figure 4 shows graphs of different measures of cluster validity for tree dimensional projection of artificial data set. We can see that all measures of cluster validity are consistent and shows significant changes of validity for 0.98Ã¢â°Â¤<i>&alpha;</i>Ã¢â°Â¤1.
 
 <img height=270 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form52_f4.png"/>
 
@@ -457,7 +457,7 @@ and
 
 <img height=73 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form15_9.png"/>
 
-and α is parameter which define relative cost of closeness of points of the same class in comparison to distance of points of different classes.
+and Î± is parameter which define relative cost of closeness of points of the same class in comparison to distance of points of different classes.
 
 It was shown that this problem is equivalent to
 
@@ -487,7 +487,7 @@ The last formula demonstrates principal distinctions of ASPCA and PCA:
 2. For usual PCA increasing of number of PCs always means increasing of target functional but for ASPCA it is true only until corresponding eigenvalues are positive.
 
 ## <a name="Lref">References
-1.	Gorban, Alexander N., Zinovyev, Andrei Y. â€œPrincipal Graphs and Manifoldsâ€, Chapter 2 in: Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods, and Techniques, Emilio Soria Olivas et al. (eds), IGI Global, Hershey, PA, USA, 2009, pp. 28-59.
+1.	Gorban, Alexander N., Zinovyev, Andrei Y. Ã¢â¬ÅPrincipal Graphs and ManifoldsÃ¢â¬Â, Chapter 2 in: Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods, and Techniques, Emilio Soria Olivas et al. (eds), IGI Global, Hershey, PA, USA, 2009, pp. 28-59.
 2.	Zinovyev, Andrei Y. "Visualisation of multidimensional data" Krasnoyarsk: KGTU, p. 180 (2000) (In Russian).
 1.	Koren, Yehuda, and Carmel, Liran. "Robust linear dimensionality reduction" IEEE transactions on visualization and computer graphics 10, no. 4 (2004): 459-470.
 2.	Xu, Rui, and Wunsch, Don. Clustering. Vol. 10. John Wiley & Sons, 2008.
