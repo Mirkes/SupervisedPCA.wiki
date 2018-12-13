@@ -487,7 +487,7 @@ The last formula demonstrates principal distinctions of ASPCA and PCA:
 2. For usual PCA increasing of number of PCs always means increasing of target functional but for ASPCA it is true only until corresponding eigenvalues are positive.
 
 ## <a name="Lref">References
-1.	Gorban, Alexander N., Zinovyev, Andrei Y. Ã¢â¬ÅPrincipal Graphs and ManifoldsÃ¢â¬Â, Chapter 2 in: Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods, and Techniques, Emilio Soria Olivas et al. (eds), IGI Global, Hershey, PA, USA, 2009, pp. 28-59.
+1.	Gorban, Alexander N., Zinovyev, Andrei Y. "Principal Graphs and Manifolds", Chapter 2 in: Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods, and Techniques, Emilio Soria Olivas et al. (eds), IGI Global, Hershey, PA, USA, 2009, pp. 28-59.
 2.	Zinovyev, Andrei Y. "Visualisation of multidimensional data" Krasnoyarsk: KGTU, p. 180 (2000) (In Russian).
 1.	Koren, Yehuda, and Carmel, Liran. "Robust linear dimensionality reduction" IEEE transactions on visualization and computer graphics 10, no. 4 (2004): 459-470.
 2.	Xu, Rui, and Wunsch, Don. Clustering. Vol. 10. John Wiley & Sons, 2008.
