@@ -483,7 +483,7 @@ It means that we can rewrite (38) as
 <img height=77 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form80_f3.png"/>
 
 The last formula demonstrates principal distinctions of ASPCA and PCA:
-1. For usual PCA all eigenvalues of corresponding matrix ate positive but for ASPCA it is not correct.
+1. For usual PCA all eigenvalues of corresponding matrix are positive but for ASPCA it is not correct.
 2. For usual PCA increasing of number of PCs always means increasing of target functional but for ASPCA it is true only until corresponding eigenvalues are positive.
 
 ## <a name="Lref">References
