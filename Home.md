@@ -128,7 +128,7 @@ Let us consider centred data:
 
 <img height=76 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form07_5.png"/>
 
-Let us consider set of column vectors <img height=31 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form08_V.png"/> where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form09_delta.png"/> if <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form10_inej.png"/> and <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form11_delta.png"/> is KroneckerÃ¢â¬â¢s delta. Projection of data points onto <i>p</i> dimensional subspace is 
+Let us consider set of column vectors <img height=31 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form08_V.png"/> where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form09_delta.png"/> if <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form10_inej.png"/> and <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form11_delta.png"/> is Kronecker delta. Projection of data points onto <i>p</i> dimensional subspace is 
 
 <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form12_6.png"/>
 
