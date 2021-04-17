@@ -210,7 +210,7 @@ where <img height=24 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigur
 
 ## <a name="L4">Generalisation of Advanced supervised PCA
 
-In previous section Advanced supervised PCA for problem with two classes is defined for problem with two classes. To generalize this method for k classes we need to define: <i>L<sub>i</sub></i> is index of points with label <i>i</i> (points of class <i>i</i>). Functions of interest are
+In previous section Advanced supervised PCA is defined for problem with two classes. To generalize this method for k classes we need to define: <i>L<sub>i</sub></i> is index of points with label <i>i</i> (points of class <i>i</i>). Functions of interest are
 
 <img height=150 src="https://github.com/Mirkes/SupervisedPCA/wiki/WikiFigures/form35_2425.png"/>
 
