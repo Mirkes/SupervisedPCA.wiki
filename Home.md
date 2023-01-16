@@ -1,6 +1,6 @@
 Welcome to the Advanced supervised PCA function SupervisedPCA Wiki
 ## Contents
-<a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L1"><b>PCA problem</a><br>
+<a href="home#L1"><b>PCA problem</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L15"><b>PCA generalisation</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L2"><b>Property of Laplacian matrix</a><br>
 <a href="https://github.com/Mirkes/SupervisedPCA/wiki/home#L3"><b>Advanced supervised PCA</a><br>
